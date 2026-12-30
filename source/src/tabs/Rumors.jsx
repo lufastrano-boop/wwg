@@ -11,17 +11,17 @@ export default function Rumors({ f, setF }) {
     <section id="rumor">
       <h2 className="sec">{T("Rumor e uscite future")}</h2>
 
+      <Chips label="Livello" ariaLabel="Filtra per affidabilità" items={STATUSES} value={f.status} onChange={(v) => setF({ status: v })} />
+      <ul className="rumors" aria-live="polite">
+        <RumorList items={shown} labels={[T("Cosa si dice"), T("Chi lo dice"), T("Già confermato")]} />
+      </ul>
+
       {/* Legenda: spiega i tre livelli di affidabilità */}
       <div className="legend" aria-label={T("Come leggere i livelli di affidabilità")}>
         <p><span className="st st-ufficiale">{T("Ufficiale")}</span> {T("Annunciato da chi fa il gioco o la console.")}</p>
         <p><span className="st st-riportato">{T("Riportato")}</span> {T("Una testata o un giornalista con nome dice di avere fonti, ma l'azienda non conferma.")}</p>
         <p><span className="st st-voce">{T("Voce")}</span> {T("Leaker, forum o YouTuber, senza verifica indipendente.")}</p>
       </div>
-
-      <Chips label="Livello" ariaLabel="Filtra per affidabilità" items={STATUSES} value={f.status} onChange={(v) => setF({ status: v })} />
-      <ul className="rumors" aria-live="polite">
-        <RumorList items={shown} labels={[T("Cosa si dice"), T("Chi lo dice"), T("Già confermato")]} />
-      </ul>
 
       <h3 className="sub">{T("Già annunciati con data o finestra ufficiale")}</h3>
       <p className="note">{T("Qui non c'è niente da verificare: sono date comunicate dai publisher, così le distingui dalle voci qui sopra.")}</p>
