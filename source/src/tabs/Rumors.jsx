@@ -1,12 +1,12 @@
 // Scheda "Rumor": legenda dei livelli, filtro, rumor, uscite già annunciate e rumor smentiti.
 import React from "react";
-import { T, ct, dateT, RUMORS, CONFIRMED, DISPROVEN, STATUSES } from "../data.js";
+import { T, ct, dateT, RUMORS, CONFIRMED, STATUSES } from "../data.js";
 import { Chips, Link } from "../components/common.jsx";
 import RumorList from "../components/RumorList.jsx";
 
 export default function Rumors({ f, setF }) {
   // Filtro per livello di affidabilità
-  const shown = RUMORS.filter((r) => f.status === "all" || r.status === f.status);
+  const shown = RUMORS.filter((r) => !r.closed && (f.status === "all" || r.status === f.status));
   return (
     <section id="rumor">
       <h2 className="sec">{T("Rumor e uscite future")}</h2>
@@ -35,12 +35,6 @@ export default function Rumors({ f, setF }) {
         ))}
       </ul>
 
-      <h3 className="sub">{T("Rumor smentiti, ritirati o cambiati")}</h3>
-      <p className="note">{T("Casi in cui la voce è stata contraddetta dall'azienda, ritirata dalla testata o rivista dalla stessa fonte. Servono a capire quanto fidarsi di un tipo di fonte.")}</p>
-      <ul className="rumors">
-        <RumorList items={DISPROVEN} labels={[T("Cosa si diceva"), T("Chi lo diceva"), T("Com'è finita")]} />
-      </ul>
-      <p className="note">{T("Controllato tra il 2 novembre e il 18 dicembre 2026. Dove la voce arriva da un articolo che cita altri (per esempio Bloomberg), non ho aperto la fonte originale e la scheda lo dice.")}</p>
     </section>
   );
 }

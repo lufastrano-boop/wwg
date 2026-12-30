@@ -1,8 +1,9 @@
 // Scheda "Archivio": eventi conclusi e notizie più vecchie di 60 giorni.
 import React from "react";
-import { T, ct, dateT, archivedEvents, archivedArticles, articleDate, status, gameName } from "../data.js";
+import { T, ct, dateT, archivedEvents, archivedArticles, articleDate, status, gameName, RUMORS, DISPROVEN } from "../data.js";
 import { Link } from "../components/common.jsx";
 import ArticleCard from "../components/ArticleCard.jsx";
+import RumorList from "../components/RumorList.jsx";
 
 export default function Archive() {
   const evs = archivedEvents().slice().reverse();
@@ -34,6 +35,13 @@ export default function Archive() {
               </div>
             </li>
           ))}
+        </ul>
+      </section>
+
+      <section>
+        <h2 className="sec">{T("Rumor chiusi o smentiti")}</h2>
+        <ul className="rumors">
+          <RumorList items={RUMORS.filter((r) => r.closed).concat(DISPROVEN)} labels={[T("Cosa si diceva"), T("Chi lo diceva"), T("Com'è finita")]} />
         </ul>
       </section>
 
