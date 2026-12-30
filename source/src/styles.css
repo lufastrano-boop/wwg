@@ -239,3 +239,5 @@ header .eyebrow { padding-right: 0; min-height: 0; }
 .game-name { color: var(--accent); }
 .outlet { color: var(--accent2); font-size: 20px; }
 .lead-title { color: var(--accent); }
+
+.news-title { display: block; color: var(--accent); font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 1.1; margin: 2px 0 4px; }

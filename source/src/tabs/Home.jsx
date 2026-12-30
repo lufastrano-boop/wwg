@@ -81,7 +81,8 @@ export default function Home({ go, goGame }) {
         <ul className="rel">
           {rest.map((a) => (
             <li key={a.url + a.date + a.outlet}>
-              <span className="d">{dateT(a.date) + " · " + a.outlet + " · " + gameName(a.game)}</span>
+              <span className="d">{dateT(a.date) + " · " + a.outlet}</span>
+              <span className="news-title">{gameName(a.game)}</span>
               <span className="meta">{snip(newsText(a))}</span>
               <span className="meta"><Link href={a.url}>{T("Apri la fonte")}</Link></span>
             </li>
