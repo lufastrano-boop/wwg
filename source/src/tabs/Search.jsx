@@ -2,7 +2,7 @@
 import React from "react";
 import {
   T, ct, dateT, getLang, ARTICLES, RUMORS, DISPROVEN, STUDIOS, EVENTS, VIDEOS, CONFIRMED, RELEASES,
-  STATUS_LABEL, LANG_LABEL, gameName, snip,
+  STATUS_LABEL, LANG_LABEL, gameName, snip, articleText,
 } from "../data.js";
 import { Chips, Link } from "../components/common.jsx";
 import { langItems } from "./Reviews.jsx";
@@ -19,8 +19,8 @@ function search(q, slang) {
 
   ARTICLES.forEach((a) => {
     if (slang !== "all" && a.lang !== slang) return;
-    if (has([a.outlet, a.orig, a.it, gameName(a.game), a.kind, a.langName]))
-      add(T(a.kind) + " · " + T(a.langName), a.outlet + " · " + gameName(a.game), a.it || a.orig, a.url, "rec");
+    if (has([a.outlet, a.orig, a.it, a.en, a.de, gameName(a.game), a.kind, a.langName]))
+      add(T(a.kind) + " · " + T(a.langName), a.outlet + " · " + gameName(a.game), articleText(a), a.url, "rec");
   });
   RUMORS.forEach((r) => {
     if (has([r.title, r.claim, r.who, r.confirmed, r.area]))

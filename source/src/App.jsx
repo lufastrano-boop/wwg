@@ -48,7 +48,7 @@ export default function App() {
     document.documentElement.lang = lang;
   }, [lang]);
 
-  // La "vista" (affiancato / solo italiano / solo originale) è letta dal CSS tramite un attributo del body
+  // La "vista" (affiancato / solo traduzione / solo originale) è letta dal CSS tramite un attributo del body
   useEffect(() => { document.body.setAttribute("data-view", f.view); }, [f.view]);
 
   // Cambio scheda: aggiorno l'indirizzo e torno in cima
@@ -90,19 +90,33 @@ export default function App() {
   const q = query.trim();
   const searching = q.length >= 2;
 
+  // L'hero grande (payoff + spiegazione) sta solo in Home: nelle altre sezioni
+  // resta l'header compatto e il titolo della sezione fa da contesto.
+  const isHome = !searching && tab === "home";
+
   return (
     <div className="wrap">
       <header>
-        {/* Selettore lingua in alto a destra */}
-        <div className="langsw" role="group" aria-label={T("Lingua dell'interfaccia")}>
-          {LANGS.map((l) => (
-            <button key={l} type="button" aria-pressed={lang === l} onClick={() => setLangState(l)}>{l.toUpperCase()}</button>
-          ))}
+        {/* Riga compatta: logo a sinistra, selettore lingua a destra */}
+        <div className="topbar">
+          <h1>
+            <button type="button" className="logo-btn" onClick={() => go("home")} aria-label="W.W.G. World Wide Gamings — Home">
+              <span className="logo">W.W.G.</span><span className="logo-sub">World Wide Gamings</span>
+            </button>
+          </h1>
+          <div className="langsw" role="group" aria-label={T("Lingua dell'interfaccia")}>
+            {LANGS.map((l) => (
+              <button key={l} type="button" aria-pressed={lang === l} onClick={() => setLangState(l)}>{l.toUpperCase()}</button>
+            ))}
+          </div>
         </div>
-        <div className="eyebrow">{T("Player 1 pronto · aggiornato il 21 dicembre 2026")}</div>
-        <h1><span className="logo">W.W.G.</span><span className="logo-sub">World Wide Gamings</span></h1>
-        <p className="tagline">{T("Il mondo dei videogiochi, letto nella lingua delle testate")}</p>
-        <p className="lede">{T("Ogni scheda affianca il riassunto nella lingua originale e la traduzione italiana, con la fonte scritta per esteso. L'interfaccia è in italiano, inglese e tedesco. Filtra per genere e lingua.")}</p>
+        {isHome ? (
+          <>
+            <div className="eyebrow">{T("Player 1 pronto · aggiornato il 21 dicembre 2026")}</div>
+            <p className="tagline">{T("Il mondo dei videogiochi, letto nella lingua delle testate")}</p>
+            <p className="lede">{T("Ogni scheda affianca il riassunto nella lingua originale e la traduzione italiana, con la fonte scritta per esteso. L'interfaccia è in italiano, inglese e tedesco. Filtra per genere e lingua.")}</p>
+          </>
+        ) : null}
       </header>
 
       {/* Barra delle schede + pulsante Condividi */}

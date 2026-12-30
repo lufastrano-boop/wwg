@@ -86,9 +86,9 @@ h1 { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px
 .col + .col { padding-right: 0; padding-left: 18px; border-left: 1px solid var(--line); }
 .col h3 { margin: 0 0 4px; font-family: var(--font-mono); font-weight: 400; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .col p { margin: 0; max-width: 62ch; }
-body[data-view="it"] .col-orig, body[data-view="orig"] .col-it { display: none; }
-body[data-view="it"] .pair, body[data-view="orig"] .pair { grid-template-columns: 1fr; }
-body[data-view="it"] .col, body[data-view="orig"] .col { padding: 0; border: 0; }
+body[data-view="tr"] .col-orig, body[data-view="orig"] .col-tr { display: none; }
+body[data-view="tr"] .pair, body[data-view="orig"] .pair { grid-template-columns: 1fr; }
+body[data-view="tr"] .col, body[data-view="orig"] .col { padding: 0; border: 0; }
 .pair.single { grid-template-columns: 1fr; }
 .pair.single .col { padding: 0; border: 0; }
 .card-f { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; padding: 10px 18px; border-top: 1px solid var(--line); font-size: 13px; }
@@ -183,3 +183,46 @@ header .eyebrow { padding-right: 120px; min-height: 28px; }
 .hot .rel .d { color: var(--accent2); font-weight: 600; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .hot-badge { color: #06121f; } }
 :root[data-theme="dark"] .hot-badge { color: #06121f; }
+
+/* --- Riordino leggero (header + homepage) ---
+   Header compatto sempre; hero grande solo in Home (payoff/lede in App.jsx).
+   Nav su una riga scorrevole, Condividi secondario, conteggi in striscia,
+   notizia principale in evidenza. Le firme (pixel, ciano/rosa) restano. */
+.wrap { gap: 18px; }
+body { padding-block: 18px 48px; }
+header { gap: 8px; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.topbar h1 { min-width: 0; }
+.logo-btn { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; font: inherit; color: inherit; }
+.logo { font-size: clamp(22px, 5vw, 34px); }
+.logo-sub { font-size: clamp(16px, 3vw, 22px); }
+.langsw { position: static; flex: none; }
+header .eyebrow { padding-right: 0; min-height: 0; }
+.tagline { font-size: clamp(19px, 3vw, 24px); }
+.tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 2px; padding: 6px 0; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { font-size: 18px; padding: 4px 10px; white-space: nowrap; flex: none; }
+.share { flex: none; white-space: nowrap; background: transparent; border-color: var(--line); color: var(--muted); font-size: 12px; padding: 5px 12px; }
+.share:hover { border-color: var(--accent); color: var(--accent); }
+.searchbar input { padding: 6px 10px; }
+.stats-strip { display: flex; flex-wrap: wrap; gap: 8px; }
+.stat { display: flex; align-items: baseline; gap: 7px; font: inherit; text-align: left; cursor: pointer;
+  background: var(--surface); color: inherit; border: 1px solid var(--line); border-radius: 2px;
+  box-shadow: 3px 3px 0 var(--line); padding: 7px 12px; }
+.stat:hover { border-color: var(--accent); }
+.stat-n { font-family: "Press Start 2P", var(--font-mono); font-size: 13px; color: var(--accent); }
+.stat-l { font-weight: 600; font-size: 14px; }
+.stat-s { font-size: 12px; color: var(--muted); }
+.hot .rel { max-height: none; overflow: visible; padding: 0; }
+.lead { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent2);
+  border-radius: 2px; box-shadow: 4px 4px 0 var(--line); padding: 14px 16px; display: grid; gap: 4px; }
+.lead .d { font-family: var(--font-mono); font-size: 13px; font-variant-numeric: tabular-nums; color: var(--accent2); font-weight: 600; }
+.lead-title { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: clamp(26px, 5vw, 36px); line-height: 1.05; text-wrap: balance; }
+.lead-text { margin: 0; max-width: 68ch; font-size: 16px; }
+.rel li.next-ev { border-left: 4px solid var(--accent2); padding: 16px; }
+.rel li.next-ev .vt { font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 1.1; }
+@media (max-width: 640px) {
+  .logo-sub { display: none; }
+  .stat-s { display: none; }
+  .tiles { grid-template-columns: repeat(2, 1fr); }
+}

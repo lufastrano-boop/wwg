@@ -1,6 +1,6 @@
 // Scheda di un articolo: testa (testata, lingua, data, voto), testo originale e traduzione, fonte.
 import React from "react";
-import { T, dateT } from "../data.js";
+import { T, dateT, getLang, articleText } from "../data.js";
 import { Link } from "./common.jsx";
 
 /* Una colonna di testo (originale o traduzione). "lang" dice al browser in che lingua è scritta. */
@@ -12,6 +12,9 @@ function Col({ cls, label, text, lang }) {
     </div>
   );
 }
+
+/* Etichetta della colonna traduzione per lingua dell'interfaccia (chiave italiana tradotta da T) */
+const TR_LABEL = { it: "Traduzione italiana", en: "Traduzione inglese", de: "Traduzione tedesca" };
 
 export default function ArticleCard({ a }) {
   // Riga sotto il nome della testata: lingua, tipo, data e autore (solo quelli presenti)
@@ -25,15 +28,16 @@ export default function ArticleCard({ a }) {
         {a.score ? <span className="score">{a.score}</span> : null}
       </div>
 
-      {/* Se l'articolo è già in italiano mostro una sola colonna, altrimenti originale + traduzione */}
-      {a.lang === "it" ? (
+      {/* Se l'originale è già nella lingua dell'interfaccia mostro una sola colonna,
+          altrimenti originale + traduzione nella lingua dell'interfaccia */}
+      {a.lang === getLang() ? (
         <div className="pair single">
-          <Col cls="" label={T("Italiano (lingua originale)")} text={a.orig} lang="it" />
+          <Col cls="" label={T(a.langName) + " (" + T("lingua originale") + ")"} text={a.orig} lang={a.lang} />
         </div>
       ) : (
         <div className="pair">
           <Col cls="col-orig" label={T("Originale") + " · " + T(a.langName)} text={a.orig} lang={a.lang} />
-          <Col cls="col-it" label={T("Traduzione italiana")} text={a.it} lang="it" />
+          <Col cls="col-tr" label={T(TR_LABEL[getLang()])} text={articleText(a)} lang={getLang()} />
         </div>
       )}
 
