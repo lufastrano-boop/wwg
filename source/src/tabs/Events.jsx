@@ -1,6 +1,6 @@
 // Scheda "Eventi": fiere ed eventi in ordine di data, più le uscite in arrivo.
 import React from "react";
-import { T, ct, dateT, EVENTS, RELEASES, status } from "../data.js";
+import { T, ct, dateT, RELEASES, status, upcomingEvents } from "../data.js";
 import { Link } from "../components/common.jsx";
 
 export default function Events() {
@@ -10,7 +10,7 @@ export default function Events() {
         <h2 className="sec">{T("Eventi")}</h2>
         <p className="note">{T("In ordine di data. Lo stato si aggiorna in base al giorno in cui apri la pagina.")}</p>
         <ul className="events">
-          {EVENTS.map((ev) => {
+          {upcomingEvents().map((ev) => {
             // status() calcola "Concluso", "In corso" o "Tra N giorni" dal giorno di oggi
             const st = status(ev);
             return (
@@ -32,6 +32,7 @@ export default function Events() {
             );
           })}
         </ul>
+        {!upcomingEvents().length ? <p className="empty">{T("Nessun evento in programma per ora. Gli eventi conclusi sono in Archivio.")}</p> : null}
       </section>
 
       <section id="novembre">

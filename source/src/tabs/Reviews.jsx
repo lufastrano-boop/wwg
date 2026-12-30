@@ -1,6 +1,6 @@
 // Scheda "Recensioni": filtri (genere, lingua, vista) e gli articoli raggruppati per gioco.
 import React from "react";
-import { T, ct, GAMES, ARTICLES, GENRES, LANG_ORDER, LANG_LABEL, VIEWS, langCount } from "../data.js";
+import { T, ct, GAMES, currentArticles, GENRES, LANG_ORDER, LANG_LABEL, VIEWS, langCount } from "../data.js";
 import { Chips } from "../components/common.jsx";
 import ArticleCard from "../components/ArticleCard.jsx";
 
@@ -13,7 +13,7 @@ export function langItems() {
 export default function Reviews({ f, setF }) {
   // Giochi che passano i filtri, ognuno con i suoi articoli (nessun articolo = gioco nascosto)
   const groups = GAMES.filter((g) => f.genre === "all" || g.genre === f.genre)
-    .map((g) => ({ g, items: ARTICLES.filter((a) => a.game === g.id && (f.lang === "all" || a.lang === f.lang)) }))
+    .map((g) => ({ g, items: currentArticles().filter((a) => a.game === g.id && (f.lang === "all" || a.lang === f.lang)) }))
     .filter((x) => x.items.length);
 
   return (

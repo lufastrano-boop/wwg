@@ -9,12 +9,13 @@ import Studios from "./tabs/Studios.jsx";
 import Nara from "./tabs/Nara.jsx";
 import Events from "./tabs/Events.jsx";
 import Outlets from "./tabs/Outlets.jsx";
+import Archive from "./tabs/Archive.jsx";
 import Search from "./tabs/Search.jsx";
 
 /* Le schede del sito: [chiave, etichetta italiana]. La chiave compare nell'indirizzo (#rec, #rum...). */
 const TABS = [
   ["home", "Home"], ["rec", "Recensioni"], ["vid", "Video"], ["rum", "Rumor"],
-  ["stu", "Studi"], ["nara", "Nara Studio"], ["ev", "Eventi"], ["out", "Testate"],
+  ["stu", "Studi"], ["nara", "Nara Studio"], ["ev", "Eventi"], ["out", "Testate"], ["arc", "Archivio"],
 ];
 const LANGS = ["it", "en", "de"];
 
@@ -144,6 +145,7 @@ export default function App() {
       {!searching && tab === "nara" ? <Nara /> : null}
       {!searching && tab === "ev" ? <Events /> : null}
       {!searching && tab === "out" ? <Outlets /> : null}
+      {!searching && tab === "arc" ? <Archive /> : null}
 
       <p className="note">{T("Come leggere le schede: il testo nella lingua originale è un breve riassunto scritto per questa rassegna, non un estratto dell'articolo. Per il testo integrale apri la fonte e usa la traduzione del browser. Dove una recensione è riportata da un altro sito, la scheda lo dice.")}</p>
 

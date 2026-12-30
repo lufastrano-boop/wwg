@@ -43,6 +43,11 @@ function ct(kind, key, i, fallback) {
 addStr([
   ["Player 1 pronto · aggiornato il 30 dicembre 2026", "Player 1 ready · updated 30 December 2026", "Player 1 bereit · aktualisiert am 30. Dezember 2026"],
   ["Segui LUFA", "Follow LUFA", "LUFA folgen"],
+  ["Archivio", "Archive", "Archiv"],
+  ["Eventi conclusi e notizie più vecchie di 60 giorni. Niente viene cancellato: qui resta la storia, con fonti e traduzioni.", "Past events and news older than 60 days. Nothing is deleted: the history stays here, with sources and translations.", "Vergangene Events und Nachrichten, die älter als 60 Tage sind. Nichts wird gelöscht: Die Geschichte bleibt hier, mit Quellen und Übersetzungen."],
+  ["Eventi conclusi", "Past events", "Vergangene Events"],
+  ["Notizie archiviate", "Archived news", "Archivierte Nachrichten"],
+  ["Nessun evento in programma per ora. Gli eventi conclusi sono in Archivio.", "No upcoming events for now. Past events are in the Archive.", "Derzeit keine kommenden Events. Vergangene Events stehen im Archiv."],
   ["Le notizie di WWG le raccontiamo in live e nei reel", "We talk about WWG news live and in reels", "Die WWG-News besprechen wir live und in Reels"],
   ["Il mondo dei videogiochi, letto nella lingua delle testate", "The world of video games, read in the language of the outlets", "Die Welt der Videospiele, gelesen in der Sprache der Redaktionen"],
   ["Ogni scheda affianca il riassunto nella lingua originale e la traduzione italiana, con la fonte scritta per esteso. L'interfaccia è in italiano, inglese e tedesco. Filtra per genere e lingua.", "Each card pairs a summary in the original language with the English translation, with the source written out in full. The interface is in Italian, English and German. Filter by genre and language.", "Jede Karte zeigt die Zusammenfassung in der Originalsprache neben der deutschen Übersetzung, mit vollständig ausgeschriebener Quelle. Die Oberfläche gibt es auf Italienisch, Englisch und Deutsch. Filtere nach Genre und Sprache."],
@@ -1540,6 +1545,24 @@ function gameName(id) { for (var i = 0; i < GAMES.length; i++) if (GAMES[i].id =
 function genreLabel(id) { for (var i = 0; i < GENRES.length; i++) if (GENRES[i][0] === id) return T(GENRES[i][1]); return id; }
 function snip(s) { s = s || ""; return s.length > 170 ? s.slice(0, 167) + "…" : s; }
 
+
+/* Archivio: eventi conclusi e notizie più vecchie di 60 giorni escono dalle sezioni attuali */
+var MESI_IT = { gen:0, feb:1, mar:2, apr:3, mag:4, giu:5, lug:6, ago:7, set:8, ott:9, nov:10, dic:11 };
+function articleDate(a) {
+  var m = String(a.date || "").match(/(\d{1,2})\s+(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)\s+(\d{4})/);
+  if (!m) return null;
+  return new Date(+m[3], MESI_IT[m[2]], +m[1]);
+}
+function isArchivedArticle(a) {
+  if (a.kind === "Recensione") return false;
+  var d = articleDate(a);
+  return !!d && (Date.now() - d.getTime()) > 60 * 86400000;
+}
+function archivedArticles() { return ARTICLES.filter(isArchivedArticle); }
+function currentArticles() { return ARTICLES.filter(function (a) { return !isArchivedArticle(a); }); }
+function upcomingEvents() { var now = new Date(); return EVENTS.filter(function (ev) { return now <= new Date(ev.end + "T23:59:59"); }); }
+function archivedEvents() { var now = new Date(); return EVENTS.filter(function (ev) { return now > new Date(ev.end + "T23:59:59"); }); }
+
 export { STR, CT, T, dateT, ct, addStr, GAMES, ARTICLES, VIDEOS, RUMORS, CONFIRMED, NARA, COUNTRIES, STUDIOS,
   EVENTS, RELEASES, DISPROVEN, OUTLETS, OUT_ST, LANG_NAME_BY_CODE, GENRES, STATUSES, STATUS_LABEL, STATUS_LEVEL,
-  LANG_ORDER, LANG_LABEL, VIEWS, FEATURED, langCount, articleText, status, gameName, genreLabel, snip };
+  LANG_ORDER, LANG_LABEL, VIEWS, FEATURED, langCount, articleText, status, articleDate, isArchivedArticle, archivedArticles, currentArticles, upcomingEvents, archivedEvents, gameName, genreLabel, snip };
