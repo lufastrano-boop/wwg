@@ -234,3 +234,8 @@ header .eyebrow { padding-right: 0; min-height: 0; }
 .lufa-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
 .lufa-links a { padding: 9px 16px; border: 1px solid rgba(0,229,255,.55); border-radius: 999px; color: #00e5ff; text-decoration: none; font-weight: 600; }
 .lufa-links a:hover { background: rgba(0,229,255,.12); }
+
+/* Gerarchia titoli: gioco ciano, testata rosa, testo bianco */
+.game-name { color: var(--accent); }
+.outlet { color: var(--accent2); font-size: 20px; }
+.lead-title { color: var(--accent); }
