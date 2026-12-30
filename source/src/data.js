@@ -1081,9 +1081,24 @@ var EVENTS = [
   { name: "The Game Awards 2026", start: "2026-12-10", end: "2026-12-10", when: "10 dic 2026", where: "Peacock Theater, Los Angeles",
     text: "Diretta su YouTube e Twitch. Grand Theft Auto VI ha vinto Game of the Year e altri premi (VGC parla di 8 premi in totale; l'elenco che ho letto ne mostra 7: Game Direction, Narrative, Score & Music, Audio Design, Performance di Manni L. Perez e Action/Adventure). Altri vincitori: Phantom Blade Zero per Best Action, The Blood of Dawnwalker per Best RPG, Big Walk per Best Independent Game e Zelda: Ocarina of Time per Best Art Direction. Tra gli annunci, secondo Tech Princess: Metro 2039 (4 febbraio 2027), Resident Evil Requiem: Echoes of Spencer (19 marzo 2027), God of War: Laufey (20 maggio 2027, PS5) e un nuovo BioShock senza data. Non ho trovato vincitori italiani né novità su Nara Studio.",
     src: [["Insider Gaming (EN)", "https://insider-gaming.com/the-game-awards-2026-date-and-venue-revealed/"], ["Gfinity (EN)", "https://www.gfinityesports.com/article/gta-6-confirmed-eligible-for-nominations-at-the-game-awards-2026"], ["VGC, vincitori (EN)", "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/"], ["Tech Princess, annunci (IT)", "https://techprincess.it/the-game-awards-2026-annunci-trailer-giochi/"]] },
+  { name: "GDC Festival of Gaming 2027", start: "2027-03-01", end: "2027-03-04", when: "1–4 mar 2027", where: "Moscone Center, San Francisco, USA",
+    text: "Nuovo formato a 4 giorni (prima 5), con Business Hall. GDC Awards il 2 marzo, IGF il 3 marzo.",
+    src: [["Sito ufficiale GDC (EN)", "https://gdconf.com/"]] },
   { name: "Gamescom 2027", start: "2027-08-23", end: "2027-08-29", when: "23–29 ago 2027", where: "Colonia, Germania",
     text: "Il periodo include i giorni per addetti ai lavori: l'ingresso generale è previsto dal 26 al 29 agosto. La data della Opening Night Live non è ancora indicata.",
-    src: [["Gameswelt (DE)", "https://www.gameswelt.de/gamescom-koeln/news/termin-fuer-das-kommende-jahr-steht-bereits-fest-334660"]] }
+    src: [["Gameswelt (DE)", "https://www.gameswelt.de/gamescom-koeln/news/termin-fuer-das-kommende-jahr-steht-bereits-fest-334660"]] },
+  { name: "Tokyo Game Show 2027", start: "2027-09-16", end: "2027-09-20", when: "16–20 set 2027", where: "Makuhari Messe, Chiba, Giappone",
+    text: "Cinque giorni, come il 2026; il 20 settembre è festa nazionale in Giappone. Suddivisione tra giorni business e pubblico da confermare da CESA.",
+    src: [["FinalWeapon: edizione 2027 (EN)", "https://finalweapon.net/2026/09/20/tokyo-game-show-returns-september-16-20-2027/"]] },
+  { name: "Paris Games Week 2027", start: "2027-10-28", end: "2027-10-31", when: "28–31 ott 2027", where: "Paris Expo Porte de Versailles, Parigi",
+    text: "Stesso weekend di Lucca Comics & Games 2027: chi segue entrambi deve scegliere.",
+    src: [["Sito ufficiale Paris Games Week (EN)", "https://www.parisgamesweek.com/en"]] },
+  { name: "Lucca Comics & Games 2027", start: "2027-10-28", end: "2027-11-01", when: "28 ott – 1 nov 2027", where: "Lucca, Toscana",
+    text: "Date annunciate alla chiusura dell'edizione 2026 (345.000 partecipanti). Stesso weekend della Paris Games Week 2027: chi segue entrambi deve scegliere.",
+    src: [["Comunicato ufficiale Lucca Comics & Games (IT)", "https://www.luccacomicsandgames.com/wp-content/uploads/2026/11/CS_1.11.2026_CHIUSURA.docx-1.pdf"]] },
+  { name: "The Game Awards 2027", start: "2027-12-09", end: "2027-12-09", when: "9 dic 2027", where: "Peacock Theater, Los Angeles",
+    text: "Annunciato il 29 dicembre 2026 sul sito ufficiale. In Europa si segue nella notte tra 9 e 10 dicembre.",
+    src: [["Sito ufficiale The Game Awards (EN)", "https://thegameawards.com/news/tga-2027-set-for-december-9"]] }
 ];
 var RELEASES = [
   { d: "4 nov", t: "World of Warcraft: Forever (PC), già uscito", s: "PC Gamer", u: "https://www.pcgamer.com/games/world-of-warcraft/everyone-gets-a-free-ticket-to-world-of-warcraft-forever-today-as-blizzard-stress-tests-the-servers-ahead-of-launch-day/" },
