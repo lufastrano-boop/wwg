@@ -159,6 +159,7 @@ export default function App() {
           <a href="https://www.instagram.com/lufa_live" target="_blank" rel="noreferrer">Instagram</a>
           <a href="https://www.youtube.com/@lufa_live" target="_blank" rel="noreferrer">YouTube</a>
           <a href="https://www.facebook.com/profile.php?id=61598141375490" target="_blank" rel="noreferrer">Facebook</a>
+          <a href="https://discord.gg/Vk8c2MPhrg" target="_blank" rel="noreferrer">Discord</a>
         </div>
       </footer>
     </div>
