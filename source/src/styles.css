@@ -241,3 +241,8 @@ header .eyebrow { padding-right: 0; min-height: 0; }
 .lead-title { color: var(--accent); }
 
 .news-title { display: block; color: var(--accent); font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 1.1; margin: 2px 0 4px; }
+
+.games-compact li { padding: 8px 14px; }
+.game-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; width: 100%; background: none; border: 0; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.game-row .news-title { font-size: 18px; margin: 0; }
+.game-row:hover .news-title { text-decoration: underline; }

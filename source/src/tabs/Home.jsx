@@ -51,7 +51,7 @@ export default function Home({ go, goGame }) {
 
   /* Giochi in rassegna ordinati per numero di fonti: primi 8, il resto a richiesta */
   const games = GAMES.map((g) => ({ g, n: ARTICLES.filter((a) => a.game === g.id).length }))
-    .sort((a, b) => b.n - a.n);
+    .sort((a, b) => a.g.name.localeCompare(b.g.name));
   const shownGames = showAllGames ? games : games.slice(0, 8);
 
   return (
@@ -144,13 +144,16 @@ export default function Home({ go, goGame }) {
       {/* Giochi in rassegna: primi 8 per numero di fonti, espandibili.
           Cliccando un riquadro si salta alla sua scheda nelle Recensioni. */}
       <h3 className="sub">{T("Giochi in rassegna")}</h3>
-      <div className="tiles">
+      <ul className="rel games-compact">
         {shownGames.map(({ g, n }) => (
-          <Tile key={g.id} big={String(n)} label={g.name}
-            sub={genreLabel(g.genre) + " · " + (n === 1 ? "1 " + T("fonte") : n + " " + T("fonti"))}
-            onClick={() => goGame(g.id)} />
+          <li key={g.id}>
+            <button type="button" className="game-row" onClick={() => goGame(g.id)}>
+              <span className="news-title">{g.name}</span>
+              <span className="meta">{genreLabel(g.genre) + " · " + (n === 1 ? "1 " + T("fonte") : n + " " + T("fonti"))}</span>
+            </button>
+          </li>
         ))}
-      </div>
+      </ul>
       {games.length > 8 ? (
         <p className="note">
           <button type="button" className="linkbtn" aria-expanded={showAllGames}
