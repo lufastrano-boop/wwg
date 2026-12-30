@@ -41,7 +41,9 @@ function ct(kind, key, i, fallback) {
 
 /* ---------- Traduzioni dei testi dell'interfaccia (parte 1 e 2) ---------- */
 addStr([
-  ["Player 1 pronto · aggiornato il 21 dicembre 2026", "Player 1 ready · updated 21 December 2026", "Player 1 bereit · aktualisiert am 21. Dezember 2026"],
+  ["Player 1 pronto · aggiornato il 30 dicembre 2026", "Player 1 ready · updated 30 December 2026", "Player 1 bereit · aktualisiert am 30. Dezember 2026"],
+  ["Segui LUFA", "Follow LUFA", "LUFA folgen"],
+  ["Le notizie di WWG le raccontiamo in live e nei reel", "We talk about WWG news live and in reels", "Die WWG-News besprechen wir live und in Reels"],
   ["Il mondo dei videogiochi, letto nella lingua delle testate", "The world of video games, read in the language of the outlets", "Die Welt der Videospiele, gelesen in der Sprache der Redaktionen"],
   ["Ogni scheda affianca il riassunto nella lingua originale e la traduzione italiana, con la fonte scritta per esteso. L'interfaccia è in italiano, inglese e tedesco. Filtra per genere e lingua.", "Each card pairs a summary in the original language with the English translation, with the source written out in full. The interface is in Italian, English and German. Filter by genre and language.", "Jede Karte zeigt die Zusammenfassung in der Originalsprache neben der deutschen Übersetzung, mit vollständig ausgeschriebener Quelle. Die Oberfläche gibt es auf Italienisch, Englisch und Deutsch. Filtere nach Genre und Sprache."],
   ["Lingua dell'interfaccia", "Interface language", "Oberflächensprache"],

@@ -226,3 +226,11 @@ header .eyebrow { padding-right: 0; min-height: 0; }
   .stat-s { display: none; }
   .tiles { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Striscia social LUFA nel footer */
+.lufa-strip { margin-top: 28px; padding: 18px; border: 1px solid rgba(255,45,149,.45); border-radius: 14px; text-align: center; }
+.lufa-strip-title { font-family: "Press Start 2P", monospace; font-size: 13px; color: #ff2d95; letter-spacing: 1px; }
+.lufa-strip p { margin: 10px 0 14px; opacity: .85; }
+.lufa-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.lufa-links a { padding: 9px 16px; border: 1px solid rgba(0,229,255,.55); border-radius: 999px; color: #00e5ff; text-decoration: none; font-weight: 600; }
+.lufa-links a:hover { background: rgba(0,229,255,.12); }

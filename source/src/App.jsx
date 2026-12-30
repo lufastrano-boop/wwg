@@ -112,7 +112,7 @@ export default function App() {
         </div>
         {isHome ? (
           <>
-            <div className="eyebrow">{T("Player 1 pronto · aggiornato il 21 dicembre 2026")}</div>
+            <div className="eyebrow">{T("Player 1 pronto · aggiornato il 30 dicembre 2026")}</div>
             <p className="tagline">{T("Il mondo dei videogiochi, letto nella lingua delle testate")}</p>
             <p className="lede">{T("Ogni scheda affianca il riassunto nella lingua originale e la traduzione italiana, con la fonte scritta per esteso. L'interfaccia è in italiano, inglese e tedesco. Filtra per genere e lingua.")}</p>
           </>
@@ -146,6 +146,19 @@ export default function App() {
       {!searching && tab === "out" ? <Outlets /> : null}
 
       <p className="note">{T("Come leggere le schede: il testo nella lingua originale è un breve riassunto scritto per questa rassegna, non un estratto dell'articolo. Per il testo integrale apri la fonte e usa la traduzione del browser. Dove una recensione è riportata da un altro sito, la scheda lo dice.")}</p>
+
+      {/* Striscia social LUFA: WWG è la redazione del canale */}
+      <footer className="lufa-strip">
+        <div className="lufa-strip-title">{T("Segui LUFA")}</div>
+        <p>{T("Le notizie di WWG le raccontiamo in live e nei reel")}</p>
+        <div className="lufa-links">
+          <a href="https://www.twitch.tv/lufa_live" target="_blank" rel="noreferrer">Twitch</a>
+          <a href="https://www.tiktok.com/@lufa_live" target="_blank" rel="noreferrer">TikTok</a>
+          <a href="https://www.instagram.com/lufa_live" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://www.youtube.com/@lufa_live" target="_blank" rel="noreferrer">YouTube</a>
+          <a href="https://www.facebook.com/profile.php?id=61598141375490" target="_blank" rel="noreferrer">Facebook</a>
+        </div>
+      </footer>
     </div>
   );
 }
