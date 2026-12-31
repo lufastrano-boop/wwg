@@ -41,7 +41,7 @@ function ct(kind, key, i, fallback) {
 
 /* ---------- Traduzioni dei testi dell'interfaccia (parte 1 e 2) ---------- */
 addStr([
-  ["Player 1 pronto · aggiornato il 30 dicembre 2026", "Player 1 ready · updated 30 December 2026", "Player 1 bereit · aktualisiert am 30. Dezember 2026"],
+  ["Player 1 pronto · aggiornato il 31 dicembre 2026", "Player 1 ready · updated 31 December 2026", "Player 1 bereit · aktualisiert am 31. Dezember 2026"],
   ["Segui LUFA", "Follow LUFA", "LUFA folgen"],
   ["Archivio", "Archive", "Archiv"],
   ["Eventi conclusi e notizie più vecchie di 60 giorni. Niente viene cancellato: qui resta la storia, con fonti e traduzioni.", "Past events and news older than 60 days. Nothing is deleted: the history stays here, with sources and translations.", "Vergangene Events und Nachrichten, die älter als 60 Tage sind. Nichts wird gelöscht: Die Geschichte bleibt hier, mit Quellen und Übersetzungen."],
@@ -186,6 +186,7 @@ addStr([
   ["Raccolta fondi", "Fundraising", "Spendenaktion"], ["Doppiaggio", "Voice acting", "Synchronisation"], ["Prossimi passi", "Next steps", "Nächste Schritte"],
   ["Editori e Giappone", "Publishers and Japan", "Publisher und Japan"], ["Lucca 2026", "Lucca 2026", "Lucca 2026"],
   ["World of Warcraft: Forever (PC), già uscito", "World of Warcraft: Forever (PC), already out", "World of Warcraft: Forever (PC), bereits erschienen"],
+  ["Football Manager 27 (PC, PS5, Xbox), già uscito", "Football Manager 27 (PC, PS5, Xbox), already out", "Football Manager 27 (PC, PS5, Xbox), bereits erschienen"],
   ["The Legend of Zelda: Ocarina of Time, remake per Switch 2", "The Legend of Zelda: Ocarina of Time, remake for Switch 2", "The Legend of Zelda: Ocarina of Time, Remake für Switch 2"],
   ["Elenco delle recensioni IGN su OpenCritic", "List of IGN reviews on OpenCritic", "Liste der IGN-Rezensionen auf OpenCritic"],
   ["Elenco delle recensioni IGN su OpenCritic (pagina 2)", "List of IGN reviews on OpenCritic (page 2)", "Liste der IGN-Rezensionen auf OpenCritic (Seite 2)"],
@@ -206,7 +207,9 @@ addStr([
   ["fonte secondaria: un dato sul software della Switch originale sembrava sbagliato, confronta con il comunicato Nintendo", "secondary source: a figure on original Switch software looked wrong, compare with Nintendo's release", "Sekundärquelle: Eine Angabe zur Software der ursprünglichen Switch wirkte falsch, vergleiche mit der Nintendo-Mitteilung"],
   ["dato di luglio: i risultati del trimestre successivo non li ho trovati", "July figure: I did not find the next quarter's results", "Angabe von Juli: Die Ergebnisse des Folgequartals habe ich nicht gefunden"],
   ["Microsoft non aveva ancora risposto alla richiesta di commento di Aftermath", "Microsoft had not yet replied to Aftermath's request for comment", "Microsoft hatte auf die Anfrage von Aftermath noch nicht geantwortet"],
-  ["notizia di un anno fa: non ho trovato risultati Ubisoft recenti verificati", "news from a year ago: I found no verified recent Ubisoft results", "Meldung von vor einem Jahr: Aktuelle, geprüfte Ubisoft-Ergebnisse habe ich nicht gefunden"]
+  ["notizia di un anno fa: non ho trovato risultati Ubisoft recenti verificati", "news from a year ago: I found no verified recent Ubisoft results", "Meldung von vor einem Jahr: Aktuelle, geprüfte Ubisoft-Ergebnisse habe ich nicht gefunden"],
+  ["numeri dall'annual report Microsoft come riportati dalle testate indicate; documento primario non aperto direttamente", "figures from Microsoft's annual report as reported by the outlets shown; primary document not opened directly", "Zahlen aus dem Microsoft-Jahresbericht, wie von den genannten Medien berichtet; Primärdokument nicht direkt geöffnet"],
+  ["fonti secondarie sui documenti Sony", "secondary sources on Sony's documents", "Sekundärquellen zu den Sony-Dokumenten"]
 ]);
 
 /* ---------- Traduzioni dei contenuti (inglese e tedesco) ---------- */
@@ -357,7 +360,7 @@ CT.en = {
     "Kunos Simulazioni e Digital Bros (505 Games)|3 giu 2026": "Assetto Corsa EVO, in Steam early access with 505 Games as publisher, receives update 0.7: five new cars, including the Audi R8 LMS GT3 Evo II and Porsche 935, a first SDK for creating cars, the Safety Rating system and a new particle system.",
     "Kunos Simulazioni e Digital Bros (505 Games)|14 nov 2023": "Historical context: Digital Bros announced layoffs of about 30% of its worldwide staff, mostly in the studios, and a strategy of sequels and fewer but costlier productions.",
     "IPID e la scena indie italiana|8-10 mag 2026": "Svilupparty reaches its 17th edition in Bologna, with free play of the games. Titles cited in the January announcement: Slaps & Beans (with Bud Spencer and Terence Hill), Retro Gadgets, Stonemachia, Simon The Sorcerer Origins and Terminator Survivors. The article does not name the studios developing them.",
-    "Nintendo|5 nov 2026": "Results for the first half of the fiscal year (April-September 2026): Switch 2 at 26.35 million consoles sold in total, 6.49 million of them in the period. Operating profit at 216.5 billion yen (+49.1%), revenue at 966 billion (-12.1%). Annual forecasts confirmed. Among Switch 2 games: Splatoon Raiders 2.42 million copies, Fire Emblem: Fortune's Weave 1.34 million, Star Fox 1.17 million.",
+    "Nintendo|5 nov 2026": "Ergebnisse des ersten Halbjahres des Geschäftsjahres (April-September 2026) aus der offiziellen Nintendo-Mitteilung vom 5. November: Umsatz 966 Mrd. Yen (-12,1 %), Betriebsgewinn 216,5 Mrd. Yen (+49,1 %). Switch 2: 6,49 Mio. Konsolen im Halbjahr (-37,4 %) und 24,49 Mio. Spiele (+18,8 %); Digitalverkäufe 249,6 Mrd. Yen (+60,5 %). Bis Ende Oktober waren über 25 Mio. Switch 2 an Spieler verkauft. Jahresprognose unverändert.",
     "Nintendo|8 set 2026": "In the September Direct it announces The Legend of Zelda: Ocarina of Time as a remake for Switch 2, out on 5 November.",
     "Capcom|28 lug 2026": "First quarter (April-June 2026): Resident Evil Requiem passes 8 million copies, Pragmata passes 2.5 million, operating profit at 41.05 billion yen (+66.9%).",
     "Bandai Namco|9 ott 2026": "Ace Combat 8: Wings of Theve passes 1 million copies in its first week, the fastest in the series, according to the game's official profiles.",
@@ -367,7 +370,10 @@ CT.en = {
     "Electronic Arts e BioWare|21 ott 2026": "BioWare closes and the new Mass Effect is cancelled; EA speaks of restructuring, with cuts of about 3% of its global staff.",
     "Electronic Arts e BioWare|30 ott 2026": "According to Bloomberg, a new Star Wars Battlefront would be behind the decision. EA and Lucasfilm did not comment in the articles read: see the card in Rumors.",
     "Ubisoft e Vantage Studios|22 nov 2025": "Tencent completes its €1.16 billion investment in Vantage Studios (Assassin's Creed, Far Cry, Rainbow Six), for a 26.32% economic stake. Ubisoft keeps control. Vantage has been operational since 1 October 2025.",
-    "Sports Interactive (SEGA)|21 ott 2026": "Football Manager 27 comes out on 10 November, with a free preview from 29 October to 3 November on PC and Mac. It follows FM26, criticized for bugs and missing features: the studio admitted it fell short of expectations."
+        "Microsoft (Xbox)|8 dic 2026": "Xbox closed fiscal 2026 (ended 30 June) with revenue of $21.79 billion, down 7%: content and services -5%, hardware -29% on fewer consoles sold (Microsoft annual report). At the 8 December shareholders meeting CFO Amy Hood spoke of more weight on great games and player value. On 2 December Xbox removed up-front concept approval for developers (up to 14 business days saved; identity, legal, safety and certification checks remain) and let ID@Xbox members use a retail console as a devkit.",
+    "Sony (PlayStation)|30 dic 2026": "PlayStation Plus Monthly Games for January 2027, from 5 January to 1 February at every tier: Ghost of Yōtei Legends (PS5, standalone, base game not included), Kena: Bridge of Spirits (PS5/PS4), Party Animals (PS5) and Tails of Iron 2: Whiskers of Winter (PS5/PS4). The lineup may differ by region.",
+    "Sony (PlayStation)|5 nov 2026": "July-September 2026 quarter for the Game & Network Services segment (Sony results of 5 November): sales 1,208.5 billion yen (+8.6%), operating income 220.1 billion yen (+82.8%, margin about 18.2%). PS5 shipped in the quarter: 2.6 million (-35%); PS4/PS5 games sold 88.2 million (+9.8%). In November total PS5 passed 100 million. Sony set 1 December 2027 as the last disc order date for new PlayStation games: from January 2028 no more disc production for new titles (reprints of existing titles remain possible).",
+"Sports Interactive (SEGA)|21 ott 2026": "Football Manager 27 comes out on 10 November, with a free preview from 29 October to 3 November on PC and Mac. It follows FM26, criticized for bugs and missing features: the studio admitted it fell short of expectations."
   },
   g: {
     ace: "Flight and action · released 2 October 2026 · PS5, Xbox Series, PC",
@@ -544,7 +550,10 @@ CT.de = {
     "Electronic Arts e BioWare|21 ott 2026": "BioWare schließt und das neue Mass Effect wird gestrichen; EA spricht von Umstrukturierung, mit Kürzungen von etwa 3 % des weltweiten Personals.",
     "Electronic Arts e BioWare|30 ott 2026": "Laut Bloomberg soll ein neues Star Wars Battlefront hinter der Entscheidung stehen. EA und Lucasfilm äußerten sich in den gelesenen Artikeln nicht: siehe die Karte unter Gerüchte.",
     "Ubisoft e Vantage Studios|22 nov 2025": "Tencent schließt die Investition von 1,16 Milliarden Euro in Vantage Studios (Assassin's Creed, Far Cry, Rainbow Six) ab, für einen wirtschaftlichen Anteil von 26,32 %. Ubisoft behält die Kontrolle. Vantage ist seit dem 1. Oktober 2025 operativ.",
-    "Sports Interactive (SEGA)|21 ott 2026": "Football Manager 27 erscheint am 10. November, mit kostenloser Vorschau vom 29. Oktober bis 3. November auf PC und Mac. Es folgt auf FM26, das wegen Bugs und fehlender Funktionen kritisiert wurde: Das Studio räumte ein, die Erwartungen nicht erfüllt zu haben."
+        "Microsoft (Xbox)|8 dic 2026": "Xbox schloss das Geschäftsjahr 2026 (Ende 30. Juni) mit 21,79 Mrd. Dollar Umsatz ab, minus 7 %: Inhalte und Dienste -5 %, Hardware -29 % wegen weniger verkaufter Konsolen (Microsoft-Jahresbericht). Auf der Hauptversammlung am 8. Dezember sprach CFO Amy Hood von mehr Gewicht auf große Spiele und Wert für die Spieler. Am 2. Dezember strich Xbox die vorherige Concept-Approval für Entwickler (bis zu 14 Arbeitstage gespart; Identitäts-, Rechts-, Sicherheits- und Zertifizierungsprüfungen bleiben) und erlaubt ID@Xbox-Mitgliedern, eine Retail-Konsole als Devkit zu nutzen.",
+    "Sony (PlayStation)|30 dic 2026": "PlayStation-Plus-Monatsspiele für Januar 2027, vom 5. Januar bis 1. Februar für alle Stufen: Ghost of Yōtei Legends (PS5, eigenständig, ohne Hauptspiel), Kena: Bridge of Spirits (PS5/PS4), Party Animals (PS5) und Tails of Iron 2: Whiskers of Winter (PS5/PS4). Die Auswahl kann je nach Region abweichen.",
+    "Sony (PlayStation)|5 nov 2026": "Quartal Juli-September 2026 des Segments Game & Network Services (Sony-Ergebnisse vom 5. November): Umsatz 1.208,5 Mrd. Yen (+8,6 %), Betriebsgewinn 220,1 Mrd. Yen (+82,8 %, Marge rund 18,2 %). Im Quartal ausgelieferte PS5: 2,6 Mio. (-35 %); verkaufte PS4-/PS5-Spiele 88,2 Mio. (+9,8 %). Im November überschritt die PS5 insgesamt 100 Mio. Sony setzte den 1. Dezember 2027 als letzte Disc-Bestellfrist für neue PlayStation-Spiele: ab Januar 2028 keine Disc-Produktion mehr für neue Titel (Nachpressungen bestehender Titel bleiben möglich).",
+"Sports Interactive (SEGA)|21 ott 2026": "Football Manager 27 erscheint am 10. November, mit kostenloser Vorschau vom 29. Oktober bis 3. November auf PC und Mac. Es folgt auf FM26, das wegen Bugs und fehlender Funktionen kritisiert wurde: Das Studio räumte ein, die Erwartungen nicht erfüllt zu haben."
   },
   g: {
     ace: "Flug und Action · erschienen am 2. Oktober 2026 · PS5, Xbox Series, PC",
@@ -589,7 +598,7 @@ var GAMES = [
     agg: [["Metacritic", "89", "al 16 settembre"], ["Vendite", "1,34 milioni", "dato Nintendo riportato da Otakukart"]] },
   { id: "splat", genre: "avv", name: "Splatoon Raiders", meta: "Spin-off per giocatore singolo · uscito nella settimana del 21 luglio 2026 · Switch 2",
     agg: [["OpenCritic", "80", ""], ["Metacritic", "81", ""], ["Vendite", "2,42 milioni", "dato Nintendo riportato da Otakukart"]] },
-  { id: "fm", genre: "gest", name: "Football Manager 27", meta: "Gestionale calcistico · in uscita il 10 novembre 2026 · prova gratuita dal 29 ottobre al 3 novembre su PC e Mac", agg: [] },
+  { id: "fm", genre: "gest", name: "Football Manager 27", meta: "Gestionale calcistico · uscito il 10 novembre 2026 · prova gratuita dal 29 ottobre al 3 novembre su PC e Mac", agg: [] },
   { id: "nvd", genre: "gdr", name: "Wonderful Neoran Valley", meta: "Monster collector roguelite · Nara Studio (Milano) con Cydonia · uscita prevista nel 2028 · piattaforme non coerenti tra le fonti",
     agg: [["Kickstarter", "circa 920.000 €", "da oltre 14.000 sostenitori, concluso"]] }
 ];
@@ -898,9 +907,10 @@ var RUMORS = [
   { title: "GTA VI su PC nel primo trimestre del 2027", area: "Gioco", status: "riportato",
     claim: "La versione PC arriverebbe tra gennaio e marzo 2027, poco dopo quella per console.",
     who: "GamesBeat, 13 ottobre 2026, con quattro fonti anonime del settore. Inven Global ha ripreso la notizia.",
-    confirmed: "Nulla. Rockstar non ha risposto alla richiesta di commento e non ha annunciato una versione PC. Ricontrollato il 18 dicembre: IBTimes (20 novembre) scrive che Rockstar ha confermato solo PS5 e Xbox Series, senza annunciare PC, prezzo, negozio o requisiti, e che GamesBeat ha aggiornato la notizia il 18 novembre ribadendo il primo trimestre 2027. Il CEO di Take-Two Strauss Zelnick, interrogato da Variety su altre piattaforme, ha risposto che «le informazioni arrivano sempre dalle nostre etichette». Non ho trovato un annuncio PC tra quelli dei The Game Awards elencati da Tech Princess.",
+    confirmed: "Nulla. Rockstar non ha risposto alla richiesta di commento e non ha annunciato una versione PC. Ricontrollato il 18 dicembre: IBTimes (20 novembre) scrive che Rockstar ha confermato solo PS5 e Xbox Series, senza annunciare PC, prezzo, negozio o requisiti, e che GamesBeat ha aggiornato la notizia il 18 novembre ribadendo il primo trimestre 2027. Il CEO di Take-Two Strauss Zelnick, interrogato da Variety su altre piattaforme, ha risposto che «le informazioni arrivano sempre dalle nostre etichette». Non ho trovato un annuncio PC tra quelli dei The Game Awards elencati da Tech Princess. Aggiornamento 31 dicembre: ancora nessuna conferma Rockstar; a dicembre le diffide Take-Two su GitHub parlano di «commercial release» PC, senza data (Men's Journal). Livello invariato: riportato (2).",
     src: [["Inven Global (riprende GamesBeat)", "'GTA 6' PC Version Could Launch in Q1 Next Year", "https://www.invenglobal.com/articles/27110/gta-6-pc-version-could-launch-in-q1-next-year"],
-          ["IBTimes UK", "Is GTA 6 Coming to PC? What Rockstar Has Confirmed and What Remains Unknown After the Console Launch", "https://www.ibtimes.co.uk/gta-vi-pc-release-early-2027-report-1833680"]] },
+          ["IBTimes UK", "Is GTA 6 Coming to PC? What Rockstar Has Confirmed and What Remains Unknown After the Console Launch", "https://www.ibtimes.co.uk/gta-vi-pc-release-early-2027-report-1833680"],
+          ["Men's Journal", "GTA 6 update: Take-Two appears to confirm PC release is coming", "https://www.mensjournal.com/news/gta-6-update-take-two-appears-to-confirm-pc-release-is-coming"]] },
   { title: "GTA VI: embargo sulle recensioni il 18 novembre", closed: true, area: "Gioco", status: "riportato",
     claim: "I codici per le recensioni sarebbero già stati inviati e l'embargo cadrebbe il giorno prima del lancio.",
     who: "L'insider NateTheHate (26 ottobre). Secondo Beebom (27 ottobre) la notizia è stata verificata in modo indipendente da Insider Gaming, di cui non ho aperto l'articolo. Beebom aggiunge che i codici sarebbero stati inviati a fine ottobre.",
@@ -935,9 +945,10 @@ var RUMORS = [
   { title: "PS6: 2027 o 2028?", area: "Hardware", status: "voce",
     claim: "Due versioni in contrasto. Nell'ottobre 2025 un utente di NeoGAF, KeplerL2, ha scritto che il 2027 è «il piano» salvo ritardi. Ad aprile 2026 un articolo di GamesRadar+ ha indicato il 2028 come più probabile, per il costo delle memorie salito da anni.",
     who: "KeplerL2 (forum, che secondo VGC aveva già riportato notizie corrette su hardware AMD) e analisi di GamesRadar+ del 23 aprile 2026, ripresa da Pulse.",
-    confirmed: "Sony non ha dato nessuna data. Mark Cerny ha parlato solo di «qualche anno».",
+    confirmed: "Sony non ha dato nessuna data. Mark Cerny ha parlato solo di «qualche anno». Aggiornamento 31 dicembre: Totoki, nel dialogo IR del 17 dicembre, dice che Sony non ha fretta di spingere la nuova generazione e ha componenti per spedire PS5 per tutto il 2027 (Kantan.News). Livello invariato: voce (1).",
     src: [["VGC", "PS6 and next Xbox console are both aiming for 2027 release, separate reports claim", "https://www.videogameschronicle.com/news/ps6-and-next-xbox-console-are-both-aiming-for-2027-release-separate-reports-claim"],
           ["Pulse (riprende GamesRadar+)", "PS6 Release Date Rumors Are Spiralling, but It Looks Like Things Could Kick Off in 2028", "https://www.pulse.bot/gaming/news/ps6-release-date-rumors-are-spiralling-but-it-looks-like-things-could-kick-off-in-2028-632a2b4c-a38d-4a6f-83c0-b3372dd79ac7/"],
+          ["Kantan.News", "Sony is in no rush for PS6, PS5 sales surpass 100 million", "https://kantan.news/news/sony-is-in-no-rush-for-ps6-ps5-sales-surpass-100-million"],
           ["Tom's Guide", "PS6 and next-gen Xbox tipped for 2027 launch — 'it's the plan' claims leaker", "https://www.tomsguide.com/gaming/playstation/ps6-and-next-gen-xbox-tipped-for-2027-launch-its-the-plan-claims-leaker"]] },
   { title: "La prossima Xbox è in sviluppo", area: "Hardware", status: "ufficiale",
     claim: "Microsoft sviluppa hardware Xbox di nuova generazione, insieme ad AMD.",
@@ -956,9 +967,9 @@ var RUMORS = [
     confirmed: "Nulla. Capcom non ha confermato. Il 22 settembre 2026 lo stesso leaker ha detto che il remake di Code: Veronica potrebbe essere slittato all'autunno 2027: vedi la scheda in «Rumor smentiti, ritirati o cambiati».",
     src: [["GamingBolt", "Resident Evil 10 Could Release in 2029, Resident Evil 1 Remake is About 4-7 Years Away – Rumor", "https://gamingbolt.com/resident-evil-10-could-release-in-2029-resident-evil-1-remake-is-about-4-7-years-away-rumor"]] },
   { title: "The Duskbloods slitta al 2027", area: "Gioco", status: "ufficiale",
-    claim: "Il gioco di FromSoftware per Switch 2 esce nel 2027 e non più nel 2026, per rifinire regole e bilanciamento dopo il test di rete.",
+    claim: "Il gioco di FromSoftware per Switch 2 esce il 18 marzo 2027 (data annunciata ai The Game Awards 2026), dopo il rinvio dal 2026 per rifinire regole e bilanciamento dopo il test di rete.",
     who: "FromSoftware, con un post sull'account X del gioco, 29 ottobre 2026.",
-    confirmed: "Il rinvio al 2027. Nessuna data precisa. Alcuni recap l'avevano ancora segnato come voce.",
+    confirmed: "Il rinvio al 2027 e la data del 18 marzo 2027 annunciata ai The Game Awards (vedi anche «Già annunciati»).",
     src: [["Game Informer", "The Duskbloods Delayed to 2027 So FromSoftware Can Adjust Game Rules and Balancing", "https://gameinformer.com/2026/10/29/the-duskbloods-delayed-to-2027-so-fromsoftware-can-adjust-game-rules-and-balancing"]] },
   { title: "Ninja Theory: proposta di chiusura", closed: true, area: "Industria", status: "ufficiale",
     claim: "Xbox ha avviato la consultazione con i dipendenti su una proposta di chiusura di Ninja Theory, lo studio di Hellblade, dopo che due accordi per cederlo sono saltati.",
@@ -1035,7 +1046,7 @@ var STUDIOS = [
     { when: "8-10 mag 2026", text: "Svilupparty arriva alla 17ª edizione a Bologna, con prova gratuita dei giochi. Titoli citati nell'annuncio di gennaio: Slaps & Beans (con Bud Spencer e Terence Hill), Retro Gadgets, Stonemachia, Simon The Sorcerer Origins e Terminator Survivors. L'articolo non indica gli studi che li sviluppano.", src: [["Multiplayer.it", "https://multiplayer.it/notizie/svilupparty-2026-torna-a-bologna-la-festa-degli-sviluppatori-italiani-di-videogiochi.html"]], note: "non ho trovato un resoconto dell'evento" }
   ] },
   { name: "Nintendo", code: "JP", country: "Giappone", it: false, role: "Publisher e sviluppatore", items: [
-    { when: "5 nov 2026", text: "Risultati del primo semestre dell'anno fiscale (aprile-settembre 2026): Switch 2 a 26,35 milioni di console vendute in totale, di cui 6,49 milioni nel periodo. Utile operativo a 216,5 miliardi di yen (+49,1%), ricavi a 966 miliardi (-12,1%). Previsioni annuali confermate. Tra i giochi Switch 2: Splatoon Raiders 2,42 milioni di copie, Fire Emblem: Fortune's Weave 1,34 milioni, Star Fox 1,17 milioni.", src: [["Otakukart", "https://otakukart.com/nintendo-reports-november-2026-financial-results-switch-2-sales-reach-26-35-million-original-switch-hits-157-20-million-units-as-operating-profit-rises-49-1/"]], note: "fonte secondaria: un dato sul software della Switch originale sembrava sbagliato, confronta con il comunicato Nintendo" },
+    { when: "5 nov 2026", text: "Risultati del primo semestre dell'anno fiscale (aprile-settembre 2026), dal comunicato ufficiale Nintendo del 5 novembre: ricavi 966 miliardi di yen (-12,1%), utile operativo 216,5 miliardi (+49,1%). Switch 2: 6,49 milioni di console nel semestre (-37,4%) e 24,49 milioni di giochi (+18,8%); vendite digitali a 249,6 miliardi di yen (+60,5%). Entro fine ottobre le Switch 2 vendute ai giocatori hanno superato i 25 milioni. Previsioni annuali confermate.", src: [["Nintendo Co., Ltd. (comunicato ufficiale)", "https://www.nintendo.co.jp/ir/pdf/2026/261105e.pdf"], ["Nintendo, materiale esplicativo risultati", "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf"]] },
     { when: "8 set 2026", text: "Nel Direct di settembre annuncia The Legend of Zelda: Ocarina of Time come remake per Switch 2, in uscita il 5 novembre.", src: [["Gematsu", "https://www.gematsu.com/2026/09/the-legend-of-zelda-ocarina-of-time-remake-launches-november-5"]] }
   ] },
   { name: "Capcom", code: "JP", country: "Giappone", it: false, role: "Publisher e sviluppatore", items: [
@@ -1057,6 +1068,13 @@ var STUDIOS = [
   ] },
   { name: "Ubisoft e Vantage Studios", code: "FR", country: "Francia", it: false, role: "Publisher e sviluppatore", items: [
     { when: "22 nov 2025", text: "Tencent completa l'investimento di 1,16 miliardi di euro in Vantage Studios (Assassin's Creed, Far Cry, Rainbow Six), per una quota economica del 26,32%. Ubisoft ne mantiene il controllo. Vantage è operativa dal 1° ottobre 2025.", src: [["Gamesmarket", "https://www.gamesmarket.global/tencent-completes-strategic-investment-in-ubisofts-vantage-studios/"]], note: "notizia di un anno fa: non ho trovato risultati Ubisoft recenti verificati" }
+  ] },
+  { name: "Microsoft (Xbox)", code: "US", country: "Stati Uniti", it: false, role: "Publisher", items: [
+    { when: "8 dic 2026", text: "Xbox chiude l'anno fiscale 2026 (terminato il 30 giugno) con ricavi di 21,79 miliardi di dollari, in calo del 7%: contenuti e servizi -5%, hardware -29% per le minori console vendute (annual report Microsoft). All'assemblea degli azionisti dell'8 dicembre la CFO Amy Hood parla di maggiore peso su grandi giochi e valore per i giocatori. Il 2 dicembre Xbox ha rimosso l'approvazione preventiva dei concept per gli sviluppatori (fino a 14 giorni lavorativi risparmiati; restano controlli di identità, legali, sicurezza e certificazione) e permette ai membri ID@Xbox di usare una console retail come devkit.", src: [["WindowsForum", "https://windowsforum.com/news/microsoft-sharpens-xbox-focus-on-games-and-player-value-after-7-revenue-decline.456308/"], ["TwistedVoxel", "https://twistedvoxel.com/microsoft-xbox-strategy-games-player-value/"], ["Tech-Insider (riporta Xbox Wire)", "https://tech-insider.org/xbox-concept-approval-removed-retail-devkit-playtest-10000-players/"]], note: "numeri dall'annual report Microsoft come riportati dalle testate indicate; documento primario non aperto direttamente" }
+  ] },
+  { name: "Sony (PlayStation)", code: "JP", country: "Giappone", it: false, role: "Publisher e sviluppatore", items: [
+    { when: "30 dic 2026", text: "Giochi mensili PlayStation Plus di gennaio 2027, dal 5 gennaio al 1° febbraio per tutti i livelli: Ghost of Yōtei Legends (PS5, versione standalone senza gioco base), Kena: Bridge of Spirits (PS5/PS4), Party Animals (PS5) e Tails of Iron 2: Whiskers of Winter (PS5/PS4). La selezione può variare per regione.", src: [["PlayStation Blog", "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"]] },
+    { when: "5 nov 2026", text: "Trimestre luglio-settembre 2026 del segmento Game & Network Services (risultati Sony del 5 novembre): vendite 1.208,5 miliardi di yen (+8,6%), utile operativo 220,1 miliardi (+82,8%, margine circa 18,2%). PS5 spedite nel trimestre: 2,6 milioni (-35%); giochi PS4/PS5 venduti 88,2 milioni (+9,8%). A novembre le PS5 totali hanno superato i 100 milioni. Sony ha fissato al 1° dicembre 2027 l'ultimo ordine di dischi per i nuovi giochi PlayStation: dal gennaio 2028 niente più produzione di dischi per i nuovi titoli (le ristampe dei titoli esistenti restano possibili).", src: [["GamesBeat (dati Sony)", "https://gamesbeat.com/sonys-game-division-profits-rose-83-in-september-quarter-but-ps5-sales-dipped/"], ["Kantan.News", "https://kantan.news/news/sony-is-in-no-rush-for-ps6-ps5-sales-surpass-100-million"], ["WatchPreviously", "https://www.watchpreviously.com/news/sony-totoki-ps5-100-million-no-rush-ps6-december-17/"]], note: "fonti secondarie sui documenti Sony" }
   ] },
   { name: "Sports Interactive (SEGA)", code: "UK", country: "Regno Unito", it: false, role: "Sviluppatore di Football Manager", items: [
     { when: "21 ott 2026", text: "Football Manager 27 esce il 10 novembre, con prova gratuita dal 29 ottobre al 3 novembre su PC e Mac. Segue FM26, criticato per bug e funzioni mancanti: lo studio ha ammesso di non aver raggiunto le aspettative.", src: [["Video Games Chronicle", "https://videogameschronicle.com/news/football-manager-27-is-launching-for-free-for-a-limited-time-following-troubled-26-game"]] }
@@ -1103,7 +1121,7 @@ var EVENTS = [
 var RELEASES = [
   { d: "4 nov", t: "World of Warcraft: Forever (PC), già uscito", s: "PC Gamer", u: "https://www.pcgamer.com/games/world-of-warcraft/everyone-gets-a-free-ticket-to-world-of-warcraft-forever-today-as-blizzard-stress-tests-the-servers-ahead-of-launch-day/" },
   { d: "5 nov", t: "The Legend of Zelda: Ocarina of Time, remake per Switch 2", s: "Gematsu", u: "https://www.gematsu.com/2026/09/the-legend-of-zelda-ocarina-of-time-remake-launches-november-5" },
-  { d: "10 nov", t: "Football Manager 27 (PC, PS5, Xbox)", s: "Gaming Amigos", u: "https://www.gamingamigos.com/post/nov-2026-game-releases-gta6" },
+  { d: "10 nov", t: "Football Manager 27 (PC, PS5, Xbox), già uscito", s: "Gaming Amigos", u: "https://www.gamingamigos.com/post/nov-2026-game-releases-gta6" },
   { d: "19 nov", t: "Grand Theft Auto VI (PS5, Xbox)", s: "Video Games Chronicle", u: "https://www.videogameschronicle.com/news/new-game-release-dates/" }
 ];
 var DISPROVEN = [
