@@ -41,7 +41,7 @@ function ct(kind, key, i, fallback) {
 
 /* ---------- Traduzioni dei testi dell'interfaccia (parte 1 e 2) ---------- */
 addStr([
-  ["Player 1 pronto · aggiornato il 31 dicembre 2026", "Player 1 ready · updated 31 December 2026", "Player 1 bereit · aktualisiert am 31. Dezember 2026"],
+  ["Player 1 pronto · aggiornato il 1 gennaio 2027", "Player 1 ready · updated 1 January 2027", "Player 1 bereit · aktualisiert am 1. Januar 2027"],
   ["Segui LUFA", "Follow LUFA", "LUFA folgen"],
   ["Archivio", "Archive", "Archiv"],
   ["Eventi conclusi e notizie più vecchie di 60 giorni. Niente viene cancellato: qui resta la storia, con fonti e traduzioni.", "Past events and news older than 60 days. Nothing is deleted: the history stays here, with sources and translations.", "Vergangene Events und Nachrichten, die älter als 60 Tage sind. Nichts wird gelöscht: Die Geschichte bleibt hier, mit Quellen und Übersetzungen."],
@@ -1119,10 +1119,9 @@ var EVENTS = [
     src: [["Sito ufficiale The Game Awards (EN)", "https://thegameawards.com/news/tga-2027-set-for-december-9"]] }
 ];
 var RELEASES = [
-  { d: "4 nov", t: "World of Warcraft: Forever (PC), già uscito", s: "PC Gamer", u: "https://www.pcgamer.com/games/world-of-warcraft/everyone-gets-a-free-ticket-to-world-of-warcraft-forever-today-as-blizzard-stress-tests-the-servers-ahead-of-launch-day/" },
-  { d: "5 nov", t: "The Legend of Zelda: Ocarina of Time, remake per Switch 2", s: "Gematsu", u: "https://www.gematsu.com/2026/09/the-legend-of-zelda-ocarina-of-time-remake-launches-november-5" },
-  { d: "10 nov", t: "Football Manager 27 (PC, PS5, Xbox), già uscito", s: "Gaming Amigos", u: "https://www.gamingamigos.com/post/nov-2026-game-releases-gta6" },
-  { d: "19 nov", t: "Grand Theft Auto VI (PS5, Xbox)", s: "Video Games Chronicle", u: "https://www.videogameschronicle.com/news/new-game-release-dates/" }
+  { d: "15 gen", t: "Stranger Than Heaven (PS5, Xbox Series X|S, PC, Game Pass)", s: "IlVideogiocatore", u: "https://www.ilvideogiocatore.it/2026/12/29/videogiochi-piu-attesi-2027/" },
+  { d: "28 gen", t: "Until Dawn 2 (PS5)", s: "IlVideogiocatore", u: "https://www.ilvideogiocatore.it/2026/12/29/videogiochi-piu-attesi-2027/" },
+  { d: "28 gen", t: "Metroid Ravenous (Switch 2)", s: "IlVideogiocatore", u: "https://www.ilvideogiocatore.it/2026/12/29/videogiochi-piu-attesi-2027/" }
 ];
 var DISPROVEN = [
   { title: "Xbox cancellerebbe la prossima console", status: "smentito", label: "Smentito", area: "Hardware",
@@ -1579,6 +1578,70 @@ function gameName(id) { for (var i = 0; i < GAMES.length; i++) if (GAMES[i].id =
 function genreLabel(id) { for (var i = 0; i < GENRES.length; i++) if (GENRES[i][0] === id) return T(GENRES[i][1]); return id; }
 function snip(s) { s = s || ""; return s.length > 170 ? s.slice(0, 167) + "…" : s; }
 
+
+
+/* ---------- Aggiornamento 1 gennaio 2027 (proposta approvata da Luigi) ---------- */
+GAMES.push(
+  { id: "od", genre: "narr", name: "OD (Kojima Productions)", meta: "Esperienza narrativa horror · assemblaggio su hardware reale nel 2027 · data e piattaforme non indicate", agg: [] },
+  { id: "darkheresy", genre: "gdr", name: "Warhammer 40,000: Dark Heresy", meta: "GdR · Owlcat Games · rinviato al 25 febbraio 2027 · PC, PS5, Xbox Series X|S", agg: [] },
+  { id: "sf6", genre: "pic", name: "Street Fighter 6", meta: "Picchiaduro · Capcom · 40° anniversario della serie dal 1 gennaio 2027 · Tifa il 26 gennaio 2027", agg: [] }
+);
+ARTICLES.push(
+  { game: "od", outlet: "Gematsu", lang: "en", langName: "Inglese", kind: "Notizia", date: "31 dic 2026", author: "", score: "",
+    orig: "In his New Year message on 31 December, Hideo Kojima says a little recording work remains, but in 2027 OD will enter a crucial phase as the team begins assembling the game on actual hardware. PHYSINT continues in parallel with concept, design, scenario, casting, modeling, location scouting, scanning and system building. Two Death Stranding anime projects and the A24 live-action film are also moving forward. No release date or platforms were given.",
+    it: "Nel messaggio di Capodanno del 31 dicembre Hideo Kojima dice che resta ancora un po' di lavoro di registrazione, ma che nel 2027 OD entrerà in una fase decisiva: la squadra comincerà ad assemblare il gioco su hardware reale. In parallelo PHYSINT prosegue con concept, design, sceneggiatura, casting, modellazione, ricerca delle location, scansioni e costruzione dei sistemi. Avanzano anche due progetti anime di Death Stranding e il film dal vivo con A24. Nessuna data di uscita né piattaforme indicate.",
+    en: "In his New Year message on 31 December, Hideo Kojima says a little recording work remains, but in 2027 OD will enter a crucial phase as the team begins assembling the game on actual hardware. PHYSINT continues in parallel with concept, design, scenario, casting, modeling, location scouting, scanning and system building. Two Death Stranding anime projects and the A24 live-action film are also moving forward. No release date or platforms were given.",
+    de: "In seiner Neujahrsbotschaft vom 31. Dezember sagt Hideo Kojima, dass noch etwas Aufnahmearbeit bleibt, OD aber 2027 in eine entscheidende Phase eintritt: Das Team beginnt, das Spiel auf echter Hardware zusammenzusetzen. Parallel läuft PHYSINT mit Konzept, Design, Drehbuch, Casting, Modellierung, Location-Suche, Scans und Systembau weiter. Auch zwei Death-Stranding-Animeprojekte und der Realfilm mit A24 kommen voran. Kein Erscheinungsdatum und keine Plattformen genannt.",
+    url: "https://www.gematsu.com/2026/12/games-industry-new-year-2027-cards-and-messages", note: "Messaggio di Kojima su X raccolto da Gematsu" },
+  { game: "gta6", outlet: "Eurogamer", lang: "en", langName: "Inglese", kind: "Notizia", date: "31 dic 2026", author: "Matt Wales", score: "",
+    orig: "Eurogamer names Grand Theft Auto VI its game of the year 2026, after placing it first in its 50 best games of 2026 list (top 10 published 30 December), ahead of Big Walk and Queen's Domain. Five developers explain why it struck them: Sam Barlow compares it to a cathedral, Robert Yang praises the engine load times, Rebecca Ford calls the complete package an unbelievable accomplishment, Jon McKellan an incredible feat of engineering and artistry, and Cara Ellison praises the romance of ordinary things done together.",
+    it: "Eurogamer nomina Grand Theft Auto VI gioco dell'anno 2026, dopo averlo messo primo nella lista dei 50 migliori giochi del 2026 (top 10 pubblicata il 30 dicembre), davanti a Big Walk e Queen's Domain. Cinque sviluppatori spiegano perché li ha colpiti: Sam Barlow lo paragona a una cattedrale, Robert Yang loda i caricamenti del motore, Rebecca Ford chiama il pacchetto completo un risultato incredibile, Jon McKellan un'impresa straordinaria di ingegneria e arte, e Cara Ellison loda il romanticismo delle cose ordinarie fatte insieme.",
+    en: "Eurogamer names Grand Theft Auto VI its game of the year 2026, after placing it first in its 50 best games of 2026 list (top 10 published 30 December), ahead of Big Walk and Queen's Domain. Five developers explain why it struck them: Sam Barlow compares it to a cathedral, Robert Yang praises the engine load times, Rebecca Ford calls the complete package an unbelievable accomplishment, Jon McKellan an incredible feat of engineering and artistry, and Cara Ellison praises the romance of ordinary things done together.",
+    de: "Eurogamer kürt Grand Theft Auto VI zu seinem Spiel des Jahres 2026, nachdem es in der Liste der 50 besten Spiele 2026 auf Platz eins stand (Top 10 am 30. Dezember veröffentlicht), vor Big Walk und Queen's Domain. Fünf Entwickler erklären, warum es sie beeindruckt hat: Sam Barlow vergleicht es mit einer Kathedrale, Robert Yang lobt die Ladezeiten der Engine, Rebecca Ford nennt das Gesamtpaket eine unglaubliche Leistung, Jon McKellan eine außergewöhnliche Tat aus Technik und Kunst, und Cara Ellison lobt die Romantik alltäglicher Dinge, die man zusammen tut.",
+    url: "https://www.eurogamer.net/gta-6-is-eurogamers-game-of-the-year-2026-five-developers-from-across-the-industry-tell-us-why-its-so-special", note: "Articolo Eurogamer non aperto direttamente; contenuto da resoconti secondari" },
+  { game: "darkheresy", outlet: "Eurogamer", lang: "en", langName: "Inglese", kind: "Notizia", date: "30 dic 2026", author: "", score: "",
+    orig: "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks, from 28 January to 25 February 2027 on PC, PS5 and Xbox Series X|S, for extra polish. Founder's Packs stay on sale until 4 February and the founders' beta now closes on 11 February.",
+    it: "Owlcat Games ha rinviato Warhammer 40,000: Dark Heresy di quattro settimane, dal 28 gennaio al 25 febbraio 2027 su PC, PS5 e Xbox Series X|S, per rifinirlo meglio. I Founder's Pack restano in vendita fino al 4 febbraio e la beta dei fondatori ora chiude l'11 febbraio.",
+    en: "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks, from 28 January to 25 February 2027 on PC, PS5 and Xbox Series X|S, for extra polish. Founder's Packs stay on sale until 4 February and the founders' beta now closes on 11 February.",
+    de: "Owlcat Games hat Warhammer 40,000: Dark Heresy um vier Wochen verschoben, vom 28. Januar auf den 25. Februar 2027 für PC, PS5 und Xbox Series X|S, für mehr Feinschliff. Founder's Packs bleiben bis zum 4. Februar im Verkauf, die Founder-Beta schließt jetzt am 11. Februar.",
+    url: "https://videogameregistry.com/news/warhammer-40000-dark-heresy-delayed-february-25-2027/", note: "Annuncio Owlcat del 29 dicembre riportato da Eurogamer il 30 dicembre; link diretto Eurogamer non recuperato" },
+  { game: "sf6", outlet: "Nintendo Life", lang: "en", langName: "Inglese", kind: "Notizia", date: "30 dic 2026", author: "", score: "",
+    orig: "Street Fighter's 40th anniversary period runs from 1 January 2027 to 29 August 2028, producer Shuhei Matsumoto told 4Gamer, as reported by Nintendo Life on 30 December. The series itself turns 40 on 30 August 2027. Tifa Lockhart from Final Fantasy VII joins Street Fighter 6 on 26 January 2027; Capcom says more anniversary projects beyond Street Fighter 6 are prepared, but has not named them.",
+    it: "Il periodo del 40° anniversario di Street Fighter va dal 1° gennaio 2027 al 29 agosto 2028, ha detto il producer Shuhei Matsumoto a 4Gamer, come riportato da Nintendo Life il 30 dicembre. La serie compie davvero 40 anni il 30 agosto 2027. Tifa Lockhart di Final Fantasy VII arriva in Street Fighter 6 il 26 gennaio 2027; Capcom dice di avere altri progetti per l'anniversario oltre Street Fighter 6, ma non li ha nominati.",
+    en: "Street Fighter's 40th anniversary period runs from 1 January 2027 to 29 August 2028, producer Shuhei Matsumoto told 4Gamer, as reported by Nintendo Life on 30 December. The series itself turns 40 on 30 August 2027. Tifa Lockhart from Final Fantasy VII joins Street Fighter 6 on 26 January 2027; Capcom says more anniversary projects beyond Street Fighter 6 are prepared, but has not named them.",
+    de: "Der Zeitraum zum 40. Jubiläum von Street Fighter läuft vom 1. Januar 2027 bis zum 29. August 2028, sagte Producer Shuhei Matsumoto gegenüber 4Gamer, wie Nintendo Life am 30. Dezember berichtete. Die Serie wird am 30. August 2027 wirklich 40 Jahre alt. Tifa Lockhart aus Final Fantasy VII kommt am 26. Januar 2027 in Street Fighter 6; Capcom sagt, weitere Jubiläumsprojekte über Street Fighter 6 hinaus seien vorbereitet, hat sie aber nicht genannt.",
+    url: "https://www.nintendolife.com/", note: "Producer Matsumoto a 4Gamer, riportato da Nintendo Life il 30 dicembre; link diretto non recuperato" }
+);
+CT.en.g.od = "Narrative horror experience · assembly on actual hardware in 2027 · no date or platforms given";
+CT.de.g.od = "Narrative Horror-Erfahrung · Zusammenbau auf echter Hardware 2027 · kein Datum und keine Plattformen genannt";
+CT.en.g.darkheresy = "RPG · Owlcat Games · delayed to 25 February 2027 · PC, PS5, Xbox Series X|S";
+CT.de.g.darkheresy = "Rollenspiel · Owlcat Games · verschoben auf den 25. Februar 2027 · PC, PS5, Xbox Series X|S";
+CT.en.g.sf6 = "Fighting game · Capcom · series 40th anniversary from 1 January 2027 · Tifa on 26 January 2027";
+CT.de.g.sf6 = "Prügelspiel · Capcom · 40. Jubiläum der Serie ab 1. Januar 2027 · Tifa am 26. Januar 2027";
+/* Sony privacy IA + Red Art Games in STUDIOS */
+STUDIOS.forEach(function (st) {
+  if (st.name === "Sony (PlayStation)") st.items.unshift(
+    { when: "31 dic 2026", text: "La privacy policy PlayStation aggiornata (versione 10, in vigore dal 29 settembre 2026, notificata via email a fine dicembre) dice che Sony può usare le informazioni personali dei giocatori per sviluppare e addestrare modelli di intelligenza artificiale. Non c'è un opt-out dedicato: le impostazioni privacy permettono di limitare i dati del dispositivo, la trascrizione vocale e la pubblicità personalizzata, ma Sony non dice se questo escluda dall'addestramento. In Regno Unito, SEE e Svizzera resta il diritto di opporsi ad alcuni trattamenti. Sony non ha confermato se l'addestramento sui dati dei giocatori sia già iniziato.", src: [["TweakTown", "https://www.tweaktown.com/news/115506/sony-may-use-your-playstation-data-to-train-ai-and-theres-no-specific-opt-out/index.html"]] }
+  );
+});
+CT.en.s["Sony (PlayStation)|31 dic 2026"] = "The updated PlayStation privacy policy (version 10, in effect since 29 September 2026, emailed to players in late December) says Sony may use players' personal information to develop and train AI models. There is no dedicated opt-out: privacy settings can limit device data, voice transcription and personalised ads, but Sony does not say whether that keeps data out of training. In the UK, EEA and Switzerland the right to object to some processing remains. Sony has not confirmed whether training on player data has already begun.";
+CT.de.s["Sony (PlayStation)|31 dic 2026"] = "Die aktualisierte PlayStation-Datenschutzrichtlinie (Version 10, in Kraft seit dem 29. September 2026, Ende Dezember per E-Mail mitgeteilt) sagt, dass Sony persönliche Daten der Spieler zur Entwicklung und zum Training von KI-Modellen nutzen darf. Es gibt kein eigenes Opt-out: Die Datenschutzeinstellungen können Gerätedaten, Sprachtranskription und personalisierte Werbung begrenzen, aber Sony sagt nicht, ob das Daten vom Training ausschließt. In Großbritannien, EWR und der Schweiz bleibt das Widerspruchsrecht gegen bestimmte Verarbeitungen. Sony hat nicht bestätigt, ob das Training mit Spielerdaten schon begonnen hat.";
+STUDIOS.push(
+  { name: "Red Art Games", code: "FR", country: "Francia", it: false, role: "Editore di giochi fisici", items: [
+    { when: "31 dic 2026", text: "Red Art Games, editore di giochi fisici, annuncia che nel 2027 darà priorità alle versioni fisiche PlayStation prima che la produzione di dischi per i nuovi giochi finisca a gennaio 2028: calendario riorganizzato e alcune uscite Switch rinviate dopo quelle PlayStation. Dettagli a gennaio.", src: [["Gematsu (lettera del CEO)", "https://www.gematsu.com/2026/12/games-industry-new-year-2027-cards-and-messages"]] }
+  ] }
+);
+CT.en.s["Red Art Games|31 dic 2026"] = "Physical publisher Red Art Games says that in 2027 it will prioritise physical PlayStation releases before disc production for new games ends in January 2028: its schedule will be reorganised and some Switch releases will follow the PlayStation ones. Details in January.";
+CT.de.s["Red Art Games|31 dic 2026"] = "Der physische Publisher Red Art Games kündigt an, 2027 physische PlayStation-Versionen zu priorisieren, bevor die Disc-Produktion für neue Spiele im Januar 2028 endet: Zeitplan neu geordnet, manche Switch-Releases erst nach den PlayStation-Versionen. Details im Januar.";
+/* Evento Direct Metroid Ravenous */
+EVENTS.push(
+  { name: "Metroid Ravenous Direct", start: "2027-01-07", end: "2027-01-07", when: "7 gen 2027, ore 15:00", where: "Online (Nintendo Direct)",
+    text: "Direct dedicato di circa 15 minuti con nuove informazioni su Metroid Ravenous, tre settimane prima dell'uscita del 28 gennaio su Switch 2.",
+    src: [["IlVideogiocatore (IT)", "https://www.ilvideogiocatore.it/2026/12/29/videogiochi-piu-attesi-2027/"]] }
+);
+CT.en.e["Metroid Ravenous Direct"] = "A dedicated Direct of about 15 minutes with new information on Metroid Ravenous, three weeks before the 28 January launch on Switch 2.";
+CT.de.e["Metroid Ravenous Direct"] = "Eine eigene Direct von rund 15 Minuten mit neuen Informationen zu Metroid Ravenous, drei Wochen vor dem Start am 28. Januar auf Switch 2.";
+EVENTS.sort(function (a, b) { return a.start < b.start ? -1 : 1; });
 
 /* Archivio: eventi conclusi e notizie più vecchie di 60 giorni escono dalle sezioni attuali */
 var MESI_IT = { gen:0, feb:1, mar:2, apr:3, mag:4, giu:5, lug:6, ago:7, set:8, ott:9, nov:10, dic:11 };
