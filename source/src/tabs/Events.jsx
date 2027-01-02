@@ -36,7 +36,7 @@ export default function Events() {
       </section>
 
       <section id="novembre">
-        <h2 className="sec">{T("In arrivo a novembre")}</h2>
+        <h2 className="sec">{T("In arrivo: gennaio e febbraio 2027")}</h2>
         <ul className="rel">
           {RELEASES.map((r) => (
             <li key={r.t}>
@@ -46,7 +46,7 @@ export default function Events() {
             </li>
           ))}
         </ul>
-        <p className="note">{T("Le date possono cambiare. Football Manager 27 viene da un calendario di una fonte minore: controlla prima di pianificare.")}</p>
+        <p className="note">{T("Date dalla selezione PlayStation Blog del 1° gennaio 2027 (14 giochi PS5 di inizio 2027): non è un calendario completo e le date possono cambiare.")}</p>
       </section>
     </>
   );

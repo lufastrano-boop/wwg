@@ -41,7 +41,7 @@ function ct(kind, key, i, fallback) {
 
 /* ---------- Traduzioni dei testi dell'interfaccia (parte 1 e 2) ---------- */
 addStr([
-  ["Player 1 pronto · aggiornato il 1 gennaio 2027", "Player 1 ready · updated 1 January 2027", "Player 1 bereit · aktualisiert am 1. Januar 2027"],
+  ["Player 1 pronto · aggiornato il 2 gennaio 2027", "Player 1 ready · updated 2 January 2027", "Player 1 bereit · aktualisiert am 2. Januar 2027"],
   ["Segui LUFA", "Follow LUFA", "LUFA folgen"],
   ["Archivio", "Archive", "Archiv"],
   ["Eventi conclusi e notizie più vecchie di 60 giorni. Niente viene cancellato: qui resta la storia, con fonti e traduzioni.", "Past events and news older than 60 days. Nothing is deleted: the history stays here, with sources and translations.", "Vergangene Events und Nachrichten, die älter als 60 Tage sind. Nichts wird gelöscht: Die Geschichte bleibt hier, mit Quellen und Übersetzungen."],
@@ -1641,6 +1641,98 @@ EVENTS.push(
 );
 CT.en.e["Metroid Ravenous Direct"] = "A dedicated Direct of about 15 minutes with new information on Metroid Ravenous, three weeks before the 28 January launch on Switch 2.";
 CT.de.e["Metroid Ravenous Direct"] = "Eine eigene Direct von rund 15 Minuten mit neuen Informationen zu Metroid Ravenous, drei Wochen vor dem Start am 28. Januar auf Switch 2.";
+EVENTS.sort(function (a, b) { return a.start < b.start ? -1 : 1; });
+
+
+/* ---------- Aggiornamento 2 gennaio 2027 (proposta approvata da Luigi) ---------- */
+/* 1. Rumor Spider-Man 3, livello 2 (riportato) */
+RUMORS.unshift(
+  { title: "Marvel's Spider-Man 3 nel 2028 o 2029, con Peter in un ruolo importante", area: "Gioco", status: "riportato",
+    claim: "Un terzo Spider-Man di Insomniac sarebbe in lavorazione con obiettivo 2028 o 2029. Peter Parker resterebbe un personaggio importante, non relegato in panchina. Green Goblin come villain principale è una previsione diffusa, non confermata.",
+    who: "La roadmap interna trapelata nel data breach Insomniac di dicembre 2023 indicava 2028 o 2029. Yuri Lowenthal, voce di Peter, ha detto a The Direct nel febbraio 2025 che Peter ci sarà nel prossimo gioco e non sarà relegato in panchina.",
+    confirmed: "Nulla di ufficiale: Sony e Insomniac non hanno annunciato il gioco, né data, piattaforme o villain. Le parti dichiarate/trapelate sono il ruolo di Peter e la finestra 2028/2029 della roadmap 2023; Green Goblin e una data 2028 precisa restano previsioni.",
+    src: [["Digital Trends", "Marvel's Spider-Man 3: everything we know", "https://www.digitaltrends.com/gaming/marvel-spider-man-3-everything-we-know/"],
+          ["ComicBook", "What's going on with Marvel's Spider-Man 3?", "https://comicbook.com/gaming/feature/whats-going-on-with-marvels-spider-man-3/"]] }
+);
+CT.en.r["Marvel's Spider-Man 3 nel 2028 o 2029, con Peter in un ruolo importante"] = ["Marvel's Spider-Man 3 in 2028 or 2029, with Peter in an important role",
+  "A third Insomniac Spider-Man is reportedly in the works targeting 2028 or 2029. Peter Parker would remain an important character, not sidelined. Green Goblin as the main villain is a widespread prediction, not confirmed.",
+  "The internal roadmap leaked in the December 2023 Insomniac data breach pointed to 2028 or 2029. Yuri Lowenthal, Peter's voice actor, told The Direct in February 2025 that Peter will be in the next game and will not be relegated to the couch.",
+  "Nothing official: Sony and Insomniac have not announced the game, a date, platforms or a villain. The stated/leaked parts are Peter's role and the 2028/2029 window from the 2023 roadmap; Green Goblin and a precise 2028 date remain predictions."];
+CT.de.r["Marvel's Spider-Man 3 nel 2028 o 2029, con Peter in un ruolo importante"] = ["Marvel's Spider-Man 3 2028 oder 2029, mit Peter in wichtiger Rolle",
+  "Ein drittes Spider-Man von Insomniac soll in Arbeit sein, Ziel 2028 oder 2029. Peter Parker bliebe eine wichtige Figur, nicht auf die Bank verbannt. Green Goblin als Hauptgegner ist eine verbreitete Vorhersage, nicht bestätigt.",
+  "Die im Datenleck bei Insomniac im Dezember 2023 geleakte interne Roadmap nannte 2028 oder 2029. Yuri Lowenthal, Peters Synchronsprecher, sagte im Februar 2025 zu The Direct, Peter werde im nächsten Spiel dabei sein und nicht auf die Bank verbannt.",
+  "Nichts Offizielles: Sony und Insomniac haben weder Spiel noch Datum, Plattformen oder Gegner angekündigt. Erklärt/geleakt sind Peters Rolle und das Fenster 2028/2029 aus der Roadmap von 2023; Green Goblin und ein genaues Datum 2028 bleiben Vorhersagen."];
+
+/* 2. GTA VI gioco dell'anno anche per Push Square; 4. Skyblivion */
+GAMES.push(
+  { id: "skyblivion", genre: "gdr", name: "Skyblivion", meta: "Remake fan gratuito di Oblivion in Skyrim Special Edition · squadra TESRenewal · 20 marzo 2027 solo PC · non ufficiale Bethesda", agg: [] }
+);
+CT.en.g.skyblivion = "Free fan remake of Oblivion inside Skyrim Special Edition · TESRenewal team · 20 March 2027, PC only · not an official Bethesda release";
+CT.de.g.skyblivion = "Kostenloses Fan-Remake von Oblivion in Skyrim Special Edition · Team TESRenewal · 20. März 2027, nur PC · kein offizieller Bethesda-Release";
+ARTICLES.push(
+  { game: "gta6", outlet: "Push Square", lang: "en", langName: "Inglese", kind: "Notizia", date: "1 gen 2027", author: "Sammy Barker", score: "",
+    orig: "Push Square puts Grand Theft Auto VI first in its Game of the Year 2026 top 10 and calls it the game of the generation, arguing that Game of the Year undersells a generation-defining, highly reactive sandbox. The ranking is decided by staff and regular contributors, with the community poll playing a considerable part.",
+    it: "Push Square mette Grand Theft Auto VI primo nella sua top 10 dei giochi dell'anno 2026 e lo chiama gioco della generazione, sostenendo che «gioco dell'anno» sminuisca una sandbox che definisce una generazione e reagisce a tutto. La classifica è decisa da staff e contributor abituali, con un peso considerevole del sondaggio della community.",
+    en: "Push Square puts Grand Theft Auto VI first in its Game of the Year 2026 top 10 and calls it the game of the generation, arguing that Game of the Year undersells a generation-defining, highly reactive sandbox. The ranking is decided by staff and regular contributors, with the community poll playing a considerable part.",
+    de: "Push Square setzt Grand Theft Auto VI auf Platz eins seiner Top 10 der Spiele des Jahres 2026 und nennt es das Spiel der Generation: «Spiel des Jahres» verkaufe eine Sandbox unter Wert, die eine Generation definiere und auf alles reagiere. Die Rangliste entscheiden Team und regelmäßige Autoren, die Community-Umfrage spielt eine erhebliche Rolle.",
+    url: "https://www.pushsquare.com/features/game-of-the-year-1-gta-6-is-the-game-of-the-generation" },
+  { game: "skyblivion", outlet: "Insider Gaming", lang: "en", langName: "Inglese", kind: "Notizia", date: "31 dic 2026", author: "", score: "",
+    orig: "The volunteer TESRenewal team has dated Skyblivion, its free fan remake of The Elder Scrolls IV: Oblivion inside Skyrim Special Edition, for 20 March 2027 on PC only, 21 years after the original. You need to own both Skyrim Special Edition and Oblivion Game of the Year Edition Deluxe (Steam or GOG). It is not an official Bethesda release.",
+    it: "La squadra di volontari TESRenewal ha datato Skyblivion, il remake gratuito fatto dai fan di The Elder Scrolls IV: Oblivion dentro Skyrim Special Edition, al 20 marzo 2027 solo su PC, 21 anni dopo l'originale. Servono sia Skyrim Special Edition sia Oblivion Game of the Year Edition Deluxe (Steam o GOG). Non è un'uscita ufficiale Bethesda.",
+    en: "The volunteer TESRenewal team has dated Skyblivion, its free fan remake of The Elder Scrolls IV: Oblivion inside Skyrim Special Edition, for 20 March 2027 on PC only, 21 years after the original. You need to own both Skyrim Special Edition and Oblivion Game of the Year Edition Deluxe (Steam or GOG). It is not an official Bethesda release.",
+    de: "Das Freiwilligen-Team TESRenewal hat Skyblivion, sein kostenloses Fan-Remake von The Elder Scrolls IV: Oblivion in Skyrim Special Edition, auf den 20. März 2027 datiert, nur für PC, 21 Jahre nach dem Original. Nötig sind Skyrim Special Edition und Oblivion Game of the Year Edition Deluxe (Steam oder GOG). Kein offizieller Bethesda-Release.",
+    url: "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/", note: "Annuncio del team TESRenewal nello Skyblivion Summit del 31 dicembre 2026, riportato anche da PC Gamer (link diretto non recuperato)" }
+);
+
+/* 3. Uscite gennaio-febbraio 2027 (selezione PlayStation Blog del 1 gennaio) */
+RELEASES.length = 0;
+RELEASES.push(
+  { d: "15 gen", t: "Stranger Than Heaven (PS5, Xbox Series X|S, PC, Game Pass)", s: "PlayStation Blog", u: "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027" },
+  { d: "15 gen", t: "Ananta (PS5, PC, mobile)", s: "PlayStation Blog", u: "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027" },
+  { d: "26 gen", t: "Forza Horizon 6 (PS5, in Giappone)", s: "PlayStation Blog", u: "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027" },
+  { d: "28 gen", t: "Until Dawn 2 (PS5)", s: "IlVideogiocatore", u: "https://www.ilvideogiocatore.it/2026/12/29/videogiochi-piu-attesi-2027/" },
+  { d: "28 gen", t: "Metroid Ravenous (Switch 2)", s: "IlVideogiocatore", u: "https://www.ilvideogiocatore.it/2026/12/29/videogiochi-piu-attesi-2027/" },
+  { d: "4 feb", t: "Metro 2039 (PS5)", s: "PlayStation Blog", u: "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027" },
+  { d: "12 feb", t: "Tomb Raider: Legacy of Atlantis (PS5)", s: "PlayStation Blog", u: "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027" },
+  { d: "18 feb", t: "Persona 4 Revival (PS5)", s: "PlayStation Blog", u: "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027" },
+  { d: "25 feb", t: "Warhammer 40,000: Dark Heresy (PC, PS5, Xbox Series X|S)", s: "Owlcat Games, riportato da Eurogamer", u: "https://videogameregistry.com/news/warhammer-40000-dark-heresy-delayed-february-25-2027/" }
+);
+addStr([
+  ["In arrivo: gennaio e febbraio 2027", "Coming in January and February 2027", "Erscheinungen im Januar und Februar 2027"],
+  ["Date dalla selezione PlayStation Blog del 1° gennaio 2027 (14 giochi PS5 di inizio 2027): non è un calendario completo e le date possono cambiare.", "Dates from the PlayStation Blog selection of 1 January 2027 (14 early-2027 PS5 games): not a complete calendar, and dates can change.", "Daten aus der Auswahl des PlayStation Blog vom 1. Januar 2027 (14 PS5-Spiele für Anfang 2027): kein vollständiger Kalender, Daten können sich ändern."]
+]);
+
+/* 5. Nagoshi rompe il silenzio */
+STUDIOS.push(
+  { name: "Nagoshi Studio", code: "JP", country: "Giappone", it: false, role: "Studio di Toshihiro Nagoshi (chiuso il 31 ottobre 2026)", items: [
+    { when: "1 gen 2027", text: "Toshihiro Nagoshi, creatore di Like a Dragon, ha parlato per la prima volta dopo la chiusura di Nagoshi Studio, in una diretta Famitsu riportata da VGC il 1° gennaio: sta bene, si è scusato per non aver consegnato Gang of Dragon e ha detto che la squadra aveva pronta una versione alpha. Nessun dettaglio sulla chiusura o sul destino del gioco; nel 2027 lavorerà da freelance, tornando alle sue radici.", src: [["Video Games Chronicle", "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/"]], note: "diretta Famitsu di fine dicembre, traduzione Automaton riportata da VGC" }
+  ] }
+);
+CT.en.s["Nagoshi Studio|1 gen 2027"] = "Like a Dragon creator Toshihiro Nagoshi has spoken for the first time since Nagoshi Studio closed, in a Famitsu livestream reported by VGC on 1 January: he is doing fine, apologised for not delivering Gang of Dragon, and said the team had an alpha version ready. He shared no details on the closure or the game's fate and will work freelance in 2027, returning to his roots.";
+CT.de.s["Nagoshi Studio|1 gen 2027"] = "Like-a-Dragon-Schöpfer Toshihiro Nagoshi hat erstmals seit der Schließung von Nagoshi Studio gesprochen, in einem Famitsu-Livestream, über den VGC am 1. Januar berichtete: Es geht ihm gut, er entschuldigte sich, Gang of Dragon nicht geliefert zu haben, und sagte, das Team habe eine Alpha-Version bereit gehabt. Keine Details zu Schließung oder Schicksal des Spiels; 2027 arbeitet er freiberuflich und kehrt zu seinen Wurzeln zurück.";
+
+/* 8. Xbox: Asha Sharma e l'IA nel 2027 (visione, nessun prodotto) */
+STUDIOS.forEach(function (st) {
+  if (st.name === "Microsoft (Xbox)") st.items.unshift(
+    { when: "1 gen 2027", text: "Asha Sharma, CEO di Xbox, scrive il 1° gennaio che nel 2027 le barriere per creare giochi cadranno più in fretta e che la storia più grande sarà come i giochi faranno avanzare l'intelligenza artificiale. Nessun prodotto, prezzo o politica Xbox annunciati: è una visione, non un lancio.", src: [["Inven Global (riporta il post su X)", "https://www.invenglobal.com/articles/30698/i-think-gaming-will-get-much-bigger-xbox-chief-gives-2027-ai-outlook"]], note: "post su X di Asha Sharma del 1° gennaio 2027, riportato anche da GamesBeat" }
+  );
+});
+CT.en.s["Microsoft (Xbox)|1 gen 2027"] = "Xbox CEO Asha Sharma wrote on 1 January that in 2027 the barriers to making games will fall faster and that the bigger story will be how gaming advances artificial intelligence. No Xbox product, price or policy was announced: an outlook, not a launch.";
+CT.de.s["Microsoft (Xbox)|1 gen 2027"] = "Xbox-CEO Asha Sharma schrieb am 1. Januar, 2027 würden die Hürden zum Spieleentwickeln schneller fallen und die größere Geschichte sei, wie Spiele die künstliche Intelligenz voranbringen. Kein Xbox-Produkt, Preis oder Politik angekündigt: eine Vision, kein Launch.";
+
+/* 6. CES 2027 Take-Two; 7. Ananta Release Showcase */
+EVENTS.push(
+  { name: "CES 2027: keynote Take-Two", start: "2027-01-07", end: "2027-01-07", when: "7 gen 2027, ore 19:00–19:40 CET", where: "ARIA, Las Vegas · livestream CES",
+    text: "Strauss Zelnick, CEO di Take-Two, parla con Geoff Keighley della prossima era dell'intrattenimento interattivo. La scheda ufficiale non annuncia nessun gioco: nessuna promessa di novità su GTA VI, versione PC o Online.",
+    src: [["Inven Global (EN)", "https://www.invenglobal.com/articles/30697/take-two-chief-zelnick-and-geoff-keighley-to-discuss-gamings-future-at-ces-2027"]] },
+  { name: "Ananta Release Showcase", start: "2027-01-09", end: "2027-01-09", when: "9 gen 2027, ore 13:00 CET", where: "Online (YouTube, in inglese, giapponese e coreano)",
+    text: "NetEase e Naked Rain mostrano combattimento, vita in città e multiplayer di Ananta, con ricompense di lancio e piani per gli aggiornamenti, sei giorni prima dell'uscita del 15 gennaio su PS5, PC e mobile.",
+    src: [["Gematsu (EN)", "https://www.gematsu.com/event/ananta-release-showcase"]] }
+);
+CT.en.e["CES 2027: keynote Take-Two"] = "Take-Two CEO Strauss Zelnick talks with Geoff Keighley about the next era of interactive entertainment. The official listing announces no game: no promised news on GTA VI, a PC version or Online.";
+CT.de.e["CES 2027: keynote Take-Two"] = "Take-Two-CEO Strauss Zelnick spricht mit Geoff Keighley über die nächste Ära der interaktiven Unterhaltung. Die offizielle Ankündigung nennt kein Spiel: keine versprochenen Neuigkeiten zu GTA VI, PC-Version oder Online.";
+CT.en.e["Ananta Release Showcase"] = "NetEase and Naked Rain show Ananta's combat, city life and multiplayer, with launch rewards and update plans, six days before the 15 January release on PS5, PC and mobile.";
+CT.de.e["Ananta Release Showcase"] = "NetEase und Naked Rain zeigen Kampf, Stadtleben und Multiplayer von Ananta, mit Launch-Belohnungen und Update-Plänen, sechs Tage vor dem Start am 15. Januar auf PS5, PC und Mobilgeräten.";
 EVENTS.sort(function (a, b) { return a.start < b.start ? -1 : 1; });
 
 /* Archivio: eventi conclusi e notizie più vecchie di 60 giorni escono dalle sezioni attuali */
